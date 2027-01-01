@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://concatapp.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="https://SL.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Concat'i iki resmi adresinden indirin: [concatapp.com](https://concatapp.com/) veya [GitHub Releases](https://github.com/jub0t/Concat/releases).** Orada her zaman ücretsiz ve reklamsızdır.
+> **Concat'i iki resmi adresinden indirin: [SL.com](https://SL.com/) veya [GitHub Releases](https://github.com/jub0t/Concat/releases).** Orada her zaman ücretsiz ve reklamsızdır.
 
 ## Hakkında
 
@@ -91,14 +91,14 @@ Yapay zekâ dahil her şey kendi bilgisayarınızda veya telefonunuzda çalış�
 
 ## İndir
 
-**[Concat'i concatapp.com'dan indirin](https://concatapp.com/#download)**. Sayfa bilgisayarınıza uygun sürümü seçer, [kurulum rehberi](https://concatapp.com/guides/install) de sizi adım adım yönlendirir. Tüm sürümler [GitHub Releases](https://github.com/jub0t/Concat/releases) sayfasında da bulunur.
+**[Concat'i SL.com'dan indirin](https://SL.com/#download)**. Sayfa bilgisayarınıza uygun sürümü seçer, [kurulum rehberi](https://SL.com/guides/install) de sizi adım adım yönlendirir. Tüm sürümler [GitHub Releases](https://github.com/jub0t/Concat/releases) sayfasında da bulunur.
 
 - **Windows** · 64 bit Intel ve AMD, kurulum dosyası veya `.msi`
 - **macOS** · Apple silicon ve Intel
 - **Linux** · x86_64 ve ARM; `.deb`, `.rpm`, `.AppImage`, Arch paketi veya [Flatpark](https://flatpark.org/apps/app.concat.editor/) üzerinde topluluk Flatpak'i
 - **Android** · telefonlar ve tabletler
 
-Concat'e yeni mi başlıyorsunuz? [İlk kurgunuzla](https://concatapp.com/guides/first-edit) başlayın, [bilgisayarınızda neler gerektiğine](https://concatapp.com/guides/system-requirements) bakın veya [forumda sorun](https://concatapp.com/forum/help).
+Concat'e yeni mi başlıyorsunuz? [İlk kurgunuzla](https://SL.com/guides/first-edit) başlayın, [bilgisayarınızda neler gerektiğine](https://SL.com/guides/system-requirements) bakın veya [forumda sorun](https://SL.com/forum/help).
 
 ## Sorular
 
@@ -108,7 +108,7 @@ Concat'e yeni mi başlıyorsunuz? [İlk kurgunuzla](https://concatapp.com/guides
 
 **Hesap gerekiyor mu?** Hayır. Oturum açmak isteğe bağlı.
 
-**Çekimlerim gizli kalır mı?** Evet. Cihazınızda kalır. [Gizlilik politikası](https://concatapp.com/privacy), Concat'in hangi işler için internete bağlandığını anlatır.
+**Çekimlerim gizli kalır mı?** Evet. Cihazınızda kalır. [Gizlilik politikası](https://SL.com/privacy), Concat'in hangi işler için internete bağlandığını anlatır.
 
 **YouTube, TikTok ve müşteri işleri için kullanabilir miyim?** Evet. Yaptığınız videolar sizindir.
 
@@ -119,7 +119,7 @@ Concat'e yeni mi başlıyorsunuz? [İlk kurgunuzla](https://concatapp.com/guides
 > [!IMPORTANT]
 > Katkıda bulunmanın en iyi yolu [Concat'i kullanmak](https://github.com/jub0t/Concat/releases) ve onu daha da iyi yapacak şeyleri [bize anlatmaktır](https://github.com/jub0t/Concat/issues).
 >
-> Kod yazmaya hazır mısınız? [CONTRIBUTING.md](../CONTRIBUTING.md) kurulumu, ağacın düzenini, çalıştırılacak denetimleri ve katkıların nasıl lisanslandığını anlatır. Concat’i bir betikten, servisten ya da ajandan mı sürüyorsunuz? [Geliştirici belgeleri](https://concatapp.com/docs) Concat API’sini ve taşıyıcısını anlatır: JSON-RPC. Proje [bu tartışmada](https://github.com/jub0t/Concat/discussions/3) duyuruldu.
+> Kod yazmaya hazır mısınız? [CONTRIBUTING.md](../CONTRIBUTING.md) kurulumu, ağacın düzenini, çalıştırılacak denetimleri ve katkıların nasıl lisanslandığını anlatır. Concat’i bir betikten, servisten ya da ajandan mı sürüyorsunuz? [Geliştirici belgeleri](https://SL.com/docs) Concat API’sini ve taşıyıcısını anlatır: JSON-RPC. Proje [bu tartışmada](https://github.com/jub0t/Concat/discussions/3) duyuruldu.
 > 
 > Katkıda bulunanlar Discord sunucusunda bir `@Contributor` rolü alabilir: istemeniz yeter.
 
