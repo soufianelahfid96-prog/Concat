@@ -1,0 +1,14 @@
+format = 2
+
+[effect]
+id = "concat.roll-transition"
+name = "Roll"
+kind = "transition"
+category = "Slide"
+order = 14
+aliases = ["caprocket", "capcut"]
+description = "The next shot rolls in from the side, turning as it crosses the frame."
+
+[transition]
+fallback = "cross-fade"
+entry = "effect.wgsl"
