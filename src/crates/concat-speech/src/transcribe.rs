@@ -123,7 +123,7 @@ pub const LANGUAGES: &[(&str, &str)] = &[
     ("yi", "ייִדיש"),
     ("he", "עברית"),
     ("ur", "اردو"),
-    ("ar", "العربية"),
+    ("ar", "العربية / الدارجة المغربية"),
     ("sd", "سنڌي"),
     ("fa", "فارسی"),
     ("ps", "پښتو"),
@@ -1847,6 +1847,15 @@ fn asked_language(code: Option<&str>) -> Result<Option<&'static str>, String> {
     if code.is_empty() || code.eq_ignore_ascii_case("auto") {
         return Ok(None);
     }
+    // Moroccan Darija has no whisper code of its own: it is heard as
+    // Arabic, the way CapRocket's offline captions handle it. Accept
+    // the names a Moroccan user would type and map them to "ar".
+    if code.eq_ignore_ascii_case("ary")
+        || code.eq_ignore_ascii_case("ar-ma")
+        || code.eq_ignore_ascii_case("darija")
+    {
+        return Ok(Some("ar"));
+    }
     LANGUAGES
         .iter()
         .find(|(known, _)| known.eq_ignore_ascii_case(code))
@@ -2345,6 +2354,10 @@ mod tests {
         assert_eq!(asked_language(Some("auto")), Ok(None));
         assert_eq!(asked_language(Some("id")), Ok(Some("id")));
         assert_eq!(asked_language(Some(" ID ")), Ok(Some("id")));
+        // Moroccan Darija is heard as Arabic.
+        assert_eq!(asked_language(Some("ary")), Ok(Some("ar")));
+        assert_eq!(asked_language(Some("ar-MA")), Ok(Some("ar")));
+        assert_eq!(asked_language(Some("Darija")), Ok(Some("ar")));
         assert!(asked_language(Some("klingon")).is_err());
         assert!(english_only("base.en"));
         assert!(!english_only("small"));
