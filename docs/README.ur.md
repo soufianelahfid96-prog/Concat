@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://concatapp.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="https://SL.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Concat کو [concatapp.com](https://concatapp.com/) یا [GitHub Releases](https://github.com/jub0t/Concat/releases) سے حاصل کریں، یہی اس کے دو سرکاری ٹھکانے ہیں۔** وہاں یہ ہمیشہ مفت ہے، بغیر اشتہارات کے۔
+> **Concat کو [SL.com](https://SL.com/) یا [GitHub Releases](https://github.com/jub0t/Concat/releases) سے حاصل کریں، یہی اس کے دو سرکاری ٹھکانے ہیں۔** وہاں یہ ہمیشہ مفت ہے، بغیر اشتہارات کے۔
 
 ## تعارف
 
@@ -91,14 +91,14 @@ Concat ایک مفت، اوپن سورس ویڈیو ایڈیٹر ہے، Windows�
 
 ## ڈاؤن لوڈ
 
-**[concatapp.com سے Concat ڈاؤن لوڈ کریں](https://concatapp.com/#download)**۔ صفحہ آپ کے کمپیوٹر کے لیے درست ورژن خود چن لیتا ہے، اور [انسٹال گائیڈ](https://concatapp.com/guides/install) آپ کو قدم بہ قدم لے چلتی ہے۔ ہر ورژن [GitHub Releases](https://github.com/jub0t/Concat/releases) پر بھی موجود ہے۔
+**[SL.com سے Concat ڈاؤن لوڈ کریں](https://SL.com/#download)**۔ صفحہ آپ کے کمپیوٹر کے لیے درست ورژن خود چن لیتا ہے، اور [انسٹال گائیڈ](https://SL.com/guides/install) آپ کو قدم بہ قدم لے چلتی ہے۔ ہر ورژن [GitHub Releases](https://github.com/jub0t/Concat/releases) پر بھی موجود ہے۔
 
 - **Windows** · 64 بٹ Intel اور AMD، سیٹ اپ یا `.msi` کی صورت میں
 - **macOS** · Apple silicon اور Intel
 - **Linux** · x86_64 اور ARM، `.deb`، `.rpm`، `.AppImage`، Arch پیکج، یا [Flatpark](https://flatpark.org/apps/app.concat.editor/) پر کمیونٹی Flatpak
 - **Android** · فون اور ٹیبلٹ
 
-Concat میں نئے ہیں؟ [اپنی پہلی ایڈٹ](https://concatapp.com/guides/first-edit) سے شروع کریں، دیکھیں کہ [آپ کے کمپیوٹر کو کیا چاہیے](https://concatapp.com/guides/system-requirements)، یا [فورم پر پوچھیں](https://concatapp.com/forum/help)۔
+Concat میں نئے ہیں؟ [اپنی پہلی ایڈٹ](https://SL.com/guides/first-edit) سے شروع کریں، دیکھیں کہ [آپ کے کمپیوٹر کو کیا چاہیے](https://SL.com/guides/system-requirements)، یا [فورم پر پوچھیں](https://SL.com/forum/help)۔
 
 ## سوالات
 
@@ -108,7 +108,7 @@ Concat میں نئے ہیں؟ [اپنی پہلی ایڈٹ](https://concatapp.com
 
 **کیا اکاؤنٹ ضروری ہے؟** نہیں۔ سائن ان کرنا اختیاری ہے۔
 
-**کیا میری فوٹیج نجی رہتی ہے؟** جی ہاں۔ وہ آپ کے آلے پر ہی رہتی ہے۔ [رازداری کی پالیسی](https://concatapp.com/privacy) بتاتی ہے کہ Concat کس کام کے لیے آن لائن جاتا ہے۔
+**کیا میری فوٹیج نجی رہتی ہے؟** جی ہاں۔ وہ آپ کے آلے پر ہی رہتی ہے۔ [رازداری کی پالیسی](https://SL.com/privacy) بتاتی ہے کہ Concat کس کام کے لیے آن لائن جاتا ہے۔
 
 **کیا میں اسے YouTube، TikTok اور کلائنٹ کے کام کے لیے استعمال کر سکتا ہوں؟** جی ہاں۔ آپ کی بنائی ہوئی ویڈیوز آپ کی ہیں۔
 
@@ -119,7 +119,7 @@ Concat میں نئے ہیں؟ [اپنی پہلی ایڈٹ](https://concatapp.com
 > [!IMPORTANT]
 > حصہ ڈالنے کا بہترین طریقہ یہ ہے کہ [Concat استعمال کریں](https://github.com/jub0t/Concat/releases) اور [ہمیں بتائیں](https://github.com/jub0t/Concat/issues) کہ اسے اور بہتر کیسے بنایا جائے۔
 >
-> کوڈ لکھنے کو تیار ہیں؟ [CONTRIBUTING.md](../CONTRIBUTING.md) میں سیٹ اپ، ٹری کی ترتیب، چلائی جانے والی جانچیں اور شراکتوں کے لائسنس کی تفصیل ہے۔ کسی اسکرپٹ، سروس یا ایجنٹ سے Concat چلا رہے ہیں؟ [ڈویلپر دستاویزات](https://concatapp.com/docs) میں Concat API اور اس کا ٹرانسپورٹ ہے: JSON-RPC۔ پراجیکٹ کا اعلان [اس Discussion](https://github.com/jub0t/Concat/discussions/3) میں ہوا تھا۔
+> کوڈ لکھنے کو تیار ہیں؟ [CONTRIBUTING.md](../CONTRIBUTING.md) میں سیٹ اپ، ٹری کی ترتیب، چلائی جانے والی جانچیں اور شراکتوں کے لائسنس کی تفصیل ہے۔ کسی اسکرپٹ، سروس یا ایجنٹ سے Concat چلا رہے ہیں؟ [ڈویلپر دستاویزات](https://SL.com/docs) میں Concat API اور اس کا ٹرانسپورٹ ہے: JSON-RPC۔ پراجیکٹ کا اعلان [اس Discussion](https://github.com/jub0t/Concat/discussions/3) میں ہوا تھا۔
 > 
 > شراکت دار Discord سرور پر `@Contributor` رول لے سکتے ہیں: بس مانگ لیں۔
 
