@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://concatapp.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="https://SL.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Dapatkan Concat dari [concatapp.com](https://concatapp.com/) atau [GitHub Releases](https://github.com/jub0t/Concat/releases), dua rumah resminya.** Di sana Concat selalu gratis, tanpa iklan.
+> **Dapatkan Concat dari [SL.com](https://SL.com/) atau [GitHub Releases](https://github.com/jub0t/Concat/releases), dua rumah resminya.** Di sana Concat selalu gratis, tanpa iklan.
 
 ## Tentang
 
@@ -91,14 +91,14 @@ Semuanya berjalan di komputer atau ponsel Anda sendiri, termasuk AI-nya. Pasang,
 
 ## Unduh
 
-**[Unduh Concat dari concatapp.com](https://concatapp.com/#download)**. Halamannya memilihkan versi yang tepat untuk komputer Anda, dan [panduan pemasangan](https://concatapp.com/guides/install) menuntun Anda langkah demi langkah. Semua versi juga ada di [GitHub Releases](https://github.com/jub0t/Concat/releases).
+**[Unduh Concat dari SL.com](https://SL.com/#download)**. Halamannya memilihkan versi yang tepat untuk komputer Anda, dan [panduan pemasangan](https://SL.com/guides/install) menuntun Anda langkah demi langkah. Semua versi juga ada di [GitHub Releases](https://github.com/jub0t/Concat/releases).
 
 - **Windows** · Intel dan AMD 64-bit, sebagai setup atau `.msi`
 - **macOS** · Apple silicon dan Intel
 - **Linux** · x86_64 dan ARM, sebagai `.deb`, `.rpm`, `.AppImage`, paket Arch, atau Flatpak komunitas di [Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · ponsel dan tablet
 
-Baru mengenal Concat? Mulai dengan [editan pertama Anda](https://concatapp.com/guides/first-edit), lihat [apa yang dibutuhkan komputer Anda](https://concatapp.com/guides/system-requirements), atau [tanya di forum](https://concatapp.com/forum/help).
+Baru mengenal Concat? Mulai dengan [editan pertama Anda](https://SL.com/guides/first-edit), lihat [apa yang dibutuhkan komputer Anda](https://SL.com/guides/system-requirements), atau [tanya di forum](https://SL.com/forum/help).
 
 ## Pertanyaan
 
@@ -108,7 +108,7 @@ Baru mengenal Concat? Mulai dengan [editan pertama Anda](https://concatapp.com/g
 
 **Apakah perlu akun?** Tidak. Masuk bersifat opsional.
 
-**Apakah rekaman saya privat?** Ya. Rekaman tetap di perangkat Anda. [Kebijakan privasi](https://concatapp.com/privacy) menjelaskan untuk apa Concat terhubung ke internet.
+**Apakah rekaman saya privat?** Ya. Rekaman tetap di perangkat Anda. [Kebijakan privasi](https://SL.com/privacy) menjelaskan untuk apa Concat terhubung ke internet.
 
 **Boleh dipakai untuk YouTube, TikTok, dan pekerjaan klien?** Boleh. Video yang Anda buat adalah milik Anda.
 
@@ -119,7 +119,7 @@ Baru mengenal Concat? Mulai dengan [editan pertama Anda](https://concatapp.com/g
 > [!IMPORTANT]
 > Cara terbaik berkontribusi adalah [memakai Concat](https://github.com/jub0t/Concat/releases) dan [memberi tahu kami](https://github.com/jub0t/Concat/issues) apa yang akan membuatnya makin baik.
 >
-> Siap menulis kode? [CONTRIBUTING.md](../CONTRIBUTING.md) membahas penyiapan, tata letak pohon, pemeriksaan yang dijalankan, dan bagaimana kontribusi dilisensikan. Mengendalikan Concat dari skrip, layanan, atau agen? [Dokumentasi pengembang](https://concatapp.com/docs) membahas API Concat dan transportnya: JSON-RPC. [Diskusi ini](https://github.com/jub0t/Concat/discussions/3) adalah tempat proyek diumumkan.
+> Siap menulis kode? [CONTRIBUTING.md](../CONTRIBUTING.md) membahas penyiapan, tata letak pohon, pemeriksaan yang dijalankan, dan bagaimana kontribusi dilisensikan. Mengendalikan Concat dari skrip, layanan, atau agen? [Dokumentasi pengembang](https://SL.com/docs) membahas API Concat dan transportnya: JSON-RPC. [Diskusi ini](https://github.com/jub0t/Concat/discussions/3) adalah tempat proyek diumumkan.
 > 
 > Kontributor bisa mendapatkan peran `@Contributor` di server Discord: cukup minta saja.
 
