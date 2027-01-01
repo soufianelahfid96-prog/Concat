@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://concatapp.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="https://SL.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Concat-ı iki rəsmi ünvanından yükləyin: [concatapp.com](https://concatapp.com/) və ya [GitHub Releases](https://github.com/jub0t/Concat/releases).** Orada o həmişə pulsuz və reklamsızdır.
+> **Concat-ı iki rəsmi ünvanından yükləyin: [SL.com](https://SL.com/) və ya [GitHub Releases](https://github.com/jub0t/Concat/releases).** Orada o həmişə pulsuz və reklamsızdır.
 
 ## Haqqında
 
@@ -91,14 +91,14 @@ Süni intellekt daxil olmaqla hər şey öz kompüterinizdə və ya telefonunuzd
 
 ## Yükləmə
 
-**[Concat-ı concatapp.com saytından yükləyin](https://concatapp.com/#download)**. Səhifə kompüterinizə uyğun versiyanı seçir, [quraşdırma bələdçisi](https://concatapp.com/guides/install) isə sizi addım-addım aparır. Bütün versiyalar [GitHub Releases](https://github.com/jub0t/Concat/releases) səhifəsində də var.
+**[Concat-ı SL.com saytından yükləyin](https://SL.com/#download)**. Səhifə kompüterinizə uyğun versiyanı seçir, [quraşdırma bələdçisi](https://SL.com/guides/install) isə sizi addım-addım aparır. Bütün versiyalar [GitHub Releases](https://github.com/jub0t/Concat/releases) səhifəsində də var.
 
 - **Windows** · 64 bitlik Intel və AMD, quraşdırıcı və ya `.msi`
 - **macOS** · Apple silicon və Intel
 - **Linux** · x86_64 və ARM; `.deb`, `.rpm`, `.AppImage`, Arch paketi və ya [Flatpark](https://flatpark.org/apps/app.concat.editor/) üzərində icma Flatpak-i
 - **Android** · telefonlar və planşetlər
 
-Concat ilə yeni tanış olursunuz? [İlk montajınızdan](https://concatapp.com/guides/first-edit) başlayın, [kompüterinizə nələrin lazım olduğuna](https://concatapp.com/guides/system-requirements) baxın və ya [forumda soruşun](https://concatapp.com/forum/help).
+Concat ilə yeni tanış olursunuz? [İlk montajınızdan](https://SL.com/guides/first-edit) başlayın, [kompüterinizə nələrin lazım olduğuna](https://SL.com/guides/system-requirements) baxın və ya [forumda soruşun](https://SL.com/forum/help).
 
 ## Suallar
 
@@ -108,7 +108,7 @@ Concat ilə yeni tanış olursunuz? [İlk montajınızdan](https://concatapp.com
 
 **Hesab lazımdır?** Xeyr. Daxil olmaq istəyə bağlıdır.
 
-**Çəkilişlərim məxfi qalır?** Bəli. Onlar cihazınızda qalır. [Məxfilik siyasəti](https://concatapp.com/privacy) Concat-ın nə üçün internetə qoşulduğunu izah edir.
+**Çəkilişlərim məxfi qalır?** Bəli. Onlar cihazınızda qalır. [Məxfilik siyasəti](https://SL.com/privacy) Concat-ın nə üçün internetə qoşulduğunu izah edir.
 
 **Onu YouTube, TikTok və müştəri işləri üçün istifadə edə bilərəm?** Bəli. Hazırladığınız videolar sizindir.
 
@@ -119,7 +119,7 @@ Concat ilə yeni tanış olursunuz? [İlk montajınızdan](https://concatapp.com
 > [!IMPORTANT]
 > Ən faydalı töhfə [Concat-dan istifadə etmək](https://github.com/jub0t/Concat/releases) və onu daha da yaxşı edəcək şeyləri [bizə yazmaqdır](https://github.com/jub0t/Concat/issues).
 >
-> Kod yazmağa hazırsınız? [CONTRIBUTING.md](../CONTRIBUTING.md) mühitin qurulmasını, layihənin fayl strukturunu, işə salınmalı olan yoxlamaları və töhfələrin hansı lisenziya ilə qəbul edildiyini izah edir. Concat-ı skriptdən, servisdən və ya agentdən idarə etmək istəyirsiniz? [Developer sənədləri](https://concatapp.com/docs) Concat API-ni və onun əlaqə protokolunu, yəni JSON-RPC-ni izah edir; [docs/MCP.md](MCP.md) isə süni intellekt agentini MCP vasitəsilə necə qoşmağı göstərir. Layihə ilk dəfə [bu müzakirədə](https://github.com/jub0t/Concat/discussions/3) elan olunub.
+> Kod yazmağa hazırsınız? [CONTRIBUTING.md](../CONTRIBUTING.md) mühitin qurulmasını, layihənin fayl strukturunu, işə salınmalı olan yoxlamaları və töhfələrin hansı lisenziya ilə qəbul edildiyini izah edir. Concat-ı skriptdən, servisdən və ya agentdən idarə etmək istəyirsiniz? [Developer sənədləri](https://SL.com/docs) Concat API-ni və onun əlaqə protokolunu, yəni JSON-RPC-ni izah edir; [docs/MCP.md](MCP.md) isə süni intellekt agentini MCP vasitəsilə necə qoşmağı göstərir. Layihə ilk dəfə [bu müzakirədə](https://github.com/jub0t/Concat/discussions/3) elan olunub.
 > 
 > Töhfə verənlər Discord serverində `@Contributor` rolu ala bilər: sadəcə bunu istəyin.
 
