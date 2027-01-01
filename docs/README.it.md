@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="http://cpcutsl.duckdns.org/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://capcutsl.wuaze.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Scarica Concat da [cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) o da [GitHub Releases](https://github.com/jub0t/Concat/releases), le sue due case ufficiali.** Lì è sempre gratis e senza pubblicità.
+> **Scarica Concat da [capcutsl.wuaze.com](http://capcutsl.wuaze.com/) o da [GitHub Releases](https://github.com/jub0t/Concat/releases), le sue due case ufficiali.** Lì è sempre gratis e senza pubblicità.
 
 ## Informazioni
 
@@ -91,14 +91,14 @@ Tutto gira sul tuo computer o telefono, IA compresa. Installalo, trascina dentro
 
 ## Download
 
-**[Scarica Concat da cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/#download)**. La pagina sceglie la versione giusta per il tuo computer, e la [guida all’installazione](http://cpcutsl.duckdns.org/guides/install) ti accompagna passo dopo passo. Tutte le versioni sono anche su [GitHub Releases](https://github.com/jub0t/Concat/releases).
+**[Scarica Concat da capcutsl.wuaze.com](http://capcutsl.wuaze.com/#download)**. La pagina sceglie la versione giusta per il tuo computer, e la [guida all’installazione](http://capcutsl.wuaze.com/guides/install) ti accompagna passo dopo passo. Tutte le versioni sono anche su [GitHub Releases](https://github.com/jub0t/Concat/releases).
 
 - **Windows** · Intel e AMD a 64 bit, come installer o `.msi`
 - **macOS** · Apple silicon e Intel
 - **Linux** · x86_64 e ARM, come `.deb`, `.rpm`, `.AppImage`, pacchetto Arch o Flatpak della community su [Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · telefoni e tablet
 
-È la prima volta con Concat? Inizia con [il tuo primo montaggio](http://cpcutsl.duckdns.org/guides/first-edit), scopri [cosa serve al tuo computer](http://cpcutsl.duckdns.org/guides/system-requirements) o [chiedi sul forum](http://cpcutsl.duckdns.org/forum/help).
+È la prima volta con Concat? Inizia con [il tuo primo montaggio](http://capcutsl.wuaze.com/guides/first-edit), scopri [cosa serve al tuo computer](http://capcutsl.wuaze.com/guides/system-requirements) o [chiedi sul forum](http://capcutsl.wuaze.com/forum/help).
 
 ## Domande
 
@@ -108,7 +108,7 @@ Tutto gira sul tuo computer o telefono, IA compresa. Installalo, trascina dentro
 
 **Serve un account?** No. L’accesso è facoltativo.
 
-**I miei filmati restano privati?** Sì. Restano sul tuo dispositivo. L’[informativa sulla privacy](http://cpcutsl.duckdns.org/privacy) spiega per cosa Concat va online.
+**I miei filmati restano privati?** Sì. Restano sul tuo dispositivo. L’[informativa sulla privacy](http://capcutsl.wuaze.com/privacy) spiega per cosa Concat va online.
 
 **Posso usarlo per YouTube, TikTok e lavori per clienti?** Sì. I video che crei sono tuoi.
 
@@ -119,7 +119,7 @@ Tutto gira sul tuo computer o telefono, IA compresa. Installalo, trascina dentro
 > [!IMPORTANT]
 > Il modo migliore per contribuire è [usare Concat](https://github.com/jub0t/Concat/releases) e [dirci](https://github.com/jub0t/Concat/issues) cosa lo renderebbe ancora migliore.
 >
-> Pronto a scrivere codice? [CONTRIBUTING.md](../CONTRIBUTING.md) copre la configurazione, la struttura dell’albero, i controlli da eseguire e come vengono licenziati i contributi. Guidi Concat da uno script, un servizio o un agente? [La documentazione per sviluppatori](http://cpcutsl.duckdns.org/docs) copre l’API di Concat e il suo trasporto: JSON-RPC. [Questa Discussion](https://github.com/jub0t/Concat/discussions/3) è dove il progetto è stato annunciato.
+> Pronto a scrivere codice? [CONTRIBUTING.md](../CONTRIBUTING.md) copre la configurazione, la struttura dell’albero, i controlli da eseguire e come vengono licenziati i contributi. Guidi Concat da uno script, un servizio o un agente? [La documentazione per sviluppatori](http://capcutsl.wuaze.com/docs) copre l’API di Concat e il suo trasporto: JSON-RPC. [Questa Discussion](https://github.com/jub0t/Concat/discussions/3) è dove il progetto è stato annunciato.
 > 
 > I contributori possono ottenere un ruolo `@Contributor` sul server Discord: basta chiederlo.
 

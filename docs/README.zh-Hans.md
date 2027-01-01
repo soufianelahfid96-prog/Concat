@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="http://cpcutsl.duckdns.org/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://capcutsl.wuaze.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **请从 [cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) 或 [GitHub Releases](https://github.com/jub0t/Concat/releases) 下载 Concat，这是它仅有的两个官方来源。** 在这里下载永远免费，没有广告。
+> **请从 [capcutsl.wuaze.com](http://capcutsl.wuaze.com/) 或 [GitHub Releases](https://github.com/jub0t/Concat/releases) 下载 Concat，这是它仅有的两个官方来源。** 在这里下载永远免费，没有广告。
 
 ## 关于
 
@@ -91,14 +91,14 @@ Concat 是一款免费、开源的视频编辑器，支持 Windows、macOS、Lin
 
 ## 下载
 
-**[从 cpcutsl.duckdns.org 下载 Concat](http://cpcutsl.duckdns.org/#download)**。页面会为你的电脑选好合适的版本，[安装指南](http://cpcutsl.duckdns.org/guides/install)带你一步步完成。所有版本也都在 [GitHub Releases](https://github.com/jub0t/Concat/releases) 上。
+**[从 capcutsl.wuaze.com 下载 Concat](http://capcutsl.wuaze.com/#download)**。页面会为你的电脑选好合适的版本，[安装指南](http://capcutsl.wuaze.com/guides/install)带你一步步完成。所有版本也都在 [GitHub Releases](https://github.com/jub0t/Concat/releases) 上。
 
 - **Windows** · 64 位 Intel 和 AMD，提供安装程序或 `.msi`
 - **macOS** · Apple 芯片和 Intel
 - **Linux** · x86_64 和 ARM，提供 `.deb`、`.rpm`、`.AppImage`、Arch 软件包，以及 [Flatpark](https://flatpark.org/apps/app.concat.editor/) 上的社区版 Flatpak
 - **Android** · 手机和平板
 
-第一次用 Concat？从[你的第一次剪辑](http://cpcutsl.duckdns.org/guides/first-edit)开始，看看[电脑需要什么配置](http://cpcutsl.duckdns.org/guides/system-requirements)，或者[到论坛提问](http://cpcutsl.duckdns.org/forum/help)。
+第一次用 Concat？从[你的第一次剪辑](http://capcutsl.wuaze.com/guides/first-edit)开始，看看[电脑需要什么配置](http://capcutsl.wuaze.com/guides/system-requirements)，或者[到论坛提问](http://capcutsl.wuaze.com/forum/help)。
 
 ## 常见问题
 
@@ -108,7 +108,7 @@ Concat 是一款免费、开源的视频编辑器，支持 Windows、macOS、Lin
 
 **需要注册账号吗？** 不需要。登录是可选的。
 
-**我的素材安全私密吗？** 是的。素材留在你的设备上。Concat 在哪些情况下联网，[隐私政策](http://cpcutsl.duckdns.org/privacy)里写得很清楚。
+**我的素材安全私密吗？** 是的。素材留在你的设备上。Concat 在哪些情况下联网，[隐私政策](http://capcutsl.wuaze.com/privacy)里写得很清楚。
 
 **可以用来做 YouTube、TikTok 和客户的项目吗？** 可以。你做的视频归你所有。
 
@@ -119,7 +119,7 @@ Concat 是一款免费、开源的视频编辑器，支持 Windows、macOS、Lin
 > [!IMPORTANT]
 > 参与贡献的最好方式，就是[用一用 Concat](https://github.com/jub0t/Concat/releases)，再[告诉我们](https://github.com/jub0t/Concat/issues)怎样能让它更好。
 >
-> 准备写代码了？[CONTRIBUTING.md](../CONTRIBUTING.md) 介绍了环境搭建、目录结构、要运行的检查以及贡献的许可方式。要从脚本、服务或代理驱动 Concat？[开发者文档](http://cpcutsl.duckdns.org/docs) 介绍了 Concat API 及其传输方式：JSON-RPC。项目在 [这个 Discussion](https://github.com/jub0t/Concat/discussions/3) 里发布。
+> 准备写代码了？[CONTRIBUTING.md](../CONTRIBUTING.md) 介绍了环境搭建、目录结构、要运行的检查以及贡献的许可方式。要从脚本、服务或代理驱动 Concat？[开发者文档](http://capcutsl.wuaze.com/docs) 介绍了 Concat API 及其传输方式：JSON-RPC。项目在 [这个 Discussion](https://github.com/jub0t/Concat/discussions/3) 里发布。
 > 
 > 贡献者可以在 Discord 服务器申请 `@Contributor` 身份组，开口要就行。
 

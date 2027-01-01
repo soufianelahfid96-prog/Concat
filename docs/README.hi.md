@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="http://cpcutsl.duckdns.org/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://capcutsl.wuaze.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Concat को [cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) या [GitHub Releases](https://github.com/jub0t/Concat/releases) से लें, यही इसके दो आधिकारिक ठिकाने हैं।** वहाँ यह हमेशा मुफ़्त है, बिना किसी विज्ञापन के।
+> **Concat को [capcutsl.wuaze.com](http://capcutsl.wuaze.com/) या [GitHub Releases](https://github.com/jub0t/Concat/releases) से लें, यही इसके दो आधिकारिक ठिकाने हैं।** वहाँ यह हमेशा मुफ़्त है, बिना किसी विज्ञापन के।
 
 ## परिचय
 
@@ -91,14 +91,14 @@ Concat Windows, macOS, Linux और Android के लिए एक मुफ़
 
 ## डाउनलोड
 
-**[cpcutsl.duckdns.org से Concat डाउनलोड करें](http://cpcutsl.duckdns.org/#download)**। पेज आपके कंप्यूटर के लिए सही वर्शन चुन लेता है, और [इंस्टॉल गाइड](http://cpcutsl.duckdns.org/guides/install) आपको कदम-दर-कदम ले चलती है। हर वर्शन [GitHub Releases](https://github.com/jub0t/Concat/releases) पर भी है।
+**[capcutsl.wuaze.com से Concat डाउनलोड करें](http://capcutsl.wuaze.com/#download)**। पेज आपके कंप्यूटर के लिए सही वर्शन चुन लेता है, और [इंस्टॉल गाइड](http://capcutsl.wuaze.com/guides/install) आपको कदम-दर-कदम ले चलती है। हर वर्शन [GitHub Releases](https://github.com/jub0t/Concat/releases) पर भी है।
 
 - **Windows** · 64-बिट Intel और AMD, सेटअप या `.msi` के रूप में
 - **macOS** · Apple silicon और Intel
 - **Linux** · x86_64 और ARM, `.deb`, `.rpm`, `.AppImage`, Arch पैकेज, या [Flatpark](https://flatpark.org/apps/app.concat.editor/) पर सामुदायिक Flatpak के रूप में
 - **Android** · फ़ोन और टैबलेट
 
-Concat में नए हैं? [अपने पहले एडिट](http://cpcutsl.duckdns.org/guides/first-edit) से शुरू करें, देखें कि [आपके कंप्यूटर को क्या चाहिए](http://cpcutsl.duckdns.org/guides/system-requirements), या [फ़ोरम पर पूछें](http://cpcutsl.duckdns.org/forum/help)।
+Concat में नए हैं? [अपने पहले एडिट](http://capcutsl.wuaze.com/guides/first-edit) से शुरू करें, देखें कि [आपके कंप्यूटर को क्या चाहिए](http://capcutsl.wuaze.com/guides/system-requirements), या [फ़ोरम पर पूछें](http://capcutsl.wuaze.com/forum/help)।
 
 ## सवाल-जवाब
 
@@ -108,7 +108,7 @@ Concat में नए हैं? [अपने पहले एडिट](http
 
 **क्या अकाउंट ज़रूरी है?** नहीं। साइन इन करना वैकल्पिक है।
 
-**क्या मेरी फ़ुटेज निजी रहती है?** हाँ। वह आपके डिवाइस पर ही रहती है। [गोपनीयता नीति](http://cpcutsl.duckdns.org/privacy) बताती है कि Concat किन कामों के लिए ऑनलाइन जाता है।
+**क्या मेरी फ़ुटेज निजी रहती है?** हाँ। वह आपके डिवाइस पर ही रहती है। [गोपनीयता नीति](http://capcutsl.wuaze.com/privacy) बताती है कि Concat किन कामों के लिए ऑनलाइन जाता है।
 
 **क्या मैं इसे YouTube, TikTok और क्लाइंट के काम के लिए इस्तेमाल कर सकता हूँ?** हाँ। आपके बनाए वीडियो आपके हैं।
 
@@ -119,7 +119,7 @@ Concat में नए हैं? [अपने पहले एडिट](http
 > [!IMPORTANT]
 > योगदान का सबसे अच्छा तरीका है [Concat इस्तेमाल करना](https://github.com/jub0t/Concat/releases) और [हमें बताना](https://github.com/jub0t/Concat/issues) कि इसे और बेहतर क्या बनाएगा।
 >
-> कोड लिखने को तैयार हैं? [CONTRIBUTING.md](../CONTRIBUTING.md) में सेटअप, ट्री की बनावट, चलाई जाने वाली जाँचें और योगदान के लाइसेंस की जानकारी है। किसी स्क्रिप्ट, सर्विस या एजेंट से Concat चला रहे हैं? [डेवलपर डॉक्स](http://cpcutsl.duckdns.org/docs) में Concat API और उसका ट्रांसपोर्ट है: JSON-RPC। प्रोजेक्ट की घोषणा [इस Discussion](https://github.com/jub0t/Concat/discussions/3) में हुई थी।
+> कोड लिखने को तैयार हैं? [CONTRIBUTING.md](../CONTRIBUTING.md) में सेटअप, ट्री की बनावट, चलाई जाने वाली जाँचें और योगदान के लाइसेंस की जानकारी है। किसी स्क्रिप्ट, सर्विस या एजेंट से Concat चला रहे हैं? [डेवलपर डॉक्स](http://capcutsl.wuaze.com/docs) में Concat API और उसका ट्रांसपोर्ट है: JSON-RPC। प्रोजेक्ट की घोषणा [इस Discussion](https://github.com/jub0t/Concat/discussions/3) में हुई थी।
 > 
 > योगदानकर्ता Discord सर्वर पर `@Contributor` रोल ले सकते हैं: बस माँग लें।
 

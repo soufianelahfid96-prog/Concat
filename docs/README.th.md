@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="http://cpcutsl.duckdns.org/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://capcutsl.wuaze.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **ดาวน์โหลด Concat ได้จาก [cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) หรือ [GitHub Releases](https://github.com/jub0t/Concat/releases) ซึ่งเป็นบ้านทางการทั้งสองแห่ง** ที่นั่นใช้ฟรีเสมอ ไม่มีโฆษณา
+> **ดาวน์โหลด Concat ได้จาก [capcutsl.wuaze.com](http://capcutsl.wuaze.com/) หรือ [GitHub Releases](https://github.com/jub0t/Concat/releases) ซึ่งเป็นบ้านทางการทั้งสองแห่ง** ที่นั่นใช้ฟรีเสมอ ไม่มีโฆษณา
 
 ## เกี่ยวกับ Concat
 
@@ -91,14 +91,14 @@ Concat คือโปรแกรมตัดต่อวิดีโอฟร�
 
 ## ดาวน์โหลด
 
-**[ดาวน์โหลด Concat จาก cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/#download)** หน้าเว็บจะเลือกเวอร์ชันที่เหมาะกับคอมพิวเตอร์ของคุณ และ[คู่มือการติดตั้ง](http://cpcutsl.duckdns.org/guides/install)จะพาคุณไปทีละขั้น ทุกเวอร์ชันมีใน [GitHub Releases](https://github.com/jub0t/Concat/releases) ด้วย
+**[ดาวน์โหลด Concat จาก capcutsl.wuaze.com](http://capcutsl.wuaze.com/#download)** หน้าเว็บจะเลือกเวอร์ชันที่เหมาะกับคอมพิวเตอร์ของคุณ และ[คู่มือการติดตั้ง](http://capcutsl.wuaze.com/guides/install)จะพาคุณไปทีละขั้น ทุกเวอร์ชันมีใน [GitHub Releases](https://github.com/jub0t/Concat/releases) ด้วย
 
 - **Windows** · Intel และ AMD 64 บิต แบบตัวติดตั้งหรือ `.msi`
 - **macOS** · Apple silicon และ Intel
 - **Linux** · x86_64 และ ARM แบบ `.deb`, `.rpm`, `.AppImage`, แพ็กเกจ Arch หรือ Flatpak จากชุมชนบน [Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · โทรศัพท์และแท็บเล็ต
 
-เพิ่งเริ่มใช้ Concat? ลอง[ตัดต่อชิ้นแรกของคุณ](http://cpcutsl.duckdns.org/guides/first-edit) ดูว่า[คอมพิวเตอร์ของคุณต้องมีอะไร](http://cpcutsl.duckdns.org/guides/system-requirements) หรือ[ถามในฟอรัม](http://cpcutsl.duckdns.org/forum/help)
+เพิ่งเริ่มใช้ Concat? ลอง[ตัดต่อชิ้นแรกของคุณ](http://capcutsl.wuaze.com/guides/first-edit) ดูว่า[คอมพิวเตอร์ของคุณต้องมีอะไร](http://capcutsl.wuaze.com/guides/system-requirements) หรือ[ถามในฟอรัม](http://capcutsl.wuaze.com/forum/help)
 
 ## คำถามที่พบบ่อย
 
@@ -108,7 +108,7 @@ Concat คือโปรแกรมตัดต่อวิดีโอฟร�
 
 **ต้องมีบัญชีไหม?** ไม่ต้อง การลงชื่อเข้าใช้เป็นทางเลือก
 
-**ฟุตเทจของฉันเป็นส่วนตัวไหม?** เป็นส่วนตัว ฟุตเทจอยู่ในเครื่องของคุณ [นโยบายความเป็นส่วนตัว](http://cpcutsl.duckdns.org/privacy)บอกว่า Concat เชื่อมต่ออินเทอร์เน็ตเพื่ออะไร
+**ฟุตเทจของฉันเป็นส่วนตัวไหม?** เป็นส่วนตัว ฟุตเทจอยู่ในเครื่องของคุณ [นโยบายความเป็นส่วนตัว](http://capcutsl.wuaze.com/privacy)บอกว่า Concat เชื่อมต่ออินเทอร์เน็ตเพื่ออะไร
 
 **ใช้ทำงาน YouTube, TikTok และงานลูกค้าได้ไหม?** ได้ วิดีโอที่คุณทำเป็นของคุณ
 
@@ -119,7 +119,7 @@ Concat คือโปรแกรมตัดต่อวิดีโอฟร�
 > [!IMPORTANT]
 > วิธีที่ดีที่สุดในการมีส่วนร่วม คือ[ใช้ Concat](https://github.com/jub0t/Concat/releases) แล้ว[บอกเรา](https://github.com/jub0t/Concat/issues)ว่าอะไรจะทำให้มันดียิ่งขึ้น
 >
-> พร้อมเขียนโค้ดแล้วหรือยัง? [CONTRIBUTING.md](../CONTRIBUTING.md) อธิบายการตั้งค่า โครงสร้างของซอร์สโค้ด การตรวจสอบที่ต้องรัน และสัญญาอนุญาตของงานที่ส่งเข้ามา จะควบคุม Concat จากสคริปต์ บริการ หรือเอเจนต์ใช่ไหม? [เอกสารสำหรับนักพัฒนา](http://cpcutsl.duckdns.org/docs) อธิบาย Concat API และช่องทางรับส่งข้อมูลของมัน คือ JSON-RPC ส่วน [Discussion นี้](https://github.com/jub0t/Concat/discussions/3) คือที่ที่โปรเจกต์ประกาศเปิดตัว
+> พร้อมเขียนโค้ดแล้วหรือยัง? [CONTRIBUTING.md](../CONTRIBUTING.md) อธิบายการตั้งค่า โครงสร้างของซอร์สโค้ด การตรวจสอบที่ต้องรัน และสัญญาอนุญาตของงานที่ส่งเข้ามา จะควบคุม Concat จากสคริปต์ บริการ หรือเอเจนต์ใช่ไหม? [เอกสารสำหรับนักพัฒนา](http://capcutsl.wuaze.com/docs) อธิบาย Concat API และช่องทางรับส่งข้อมูลของมัน คือ JSON-RPC ส่วน [Discussion นี้](https://github.com/jub0t/Concat/discussions/3) คือที่ที่โปรเจกต์ประกาศเปิดตัว
 > 
 > ผู้ร่วมพัฒนาขอรับบทบาท `@Contributor` ในเซิร์ฟเวอร์ Discord ได้ แค่บอกมา
 

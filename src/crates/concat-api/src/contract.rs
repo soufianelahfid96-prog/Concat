@@ -20,7 +20,7 @@ use crate::message::{
 
 /// Where the published document lives: the website (SL/website)
 /// serves each release's copy at this path.
-const ID: &str = "http://cpcutsl.duckdns.org/concat-api.schema.json";
+const ID: &str = "http://capcutsl.wuaze.com/concat-api.schema.json";
 
 /// The contract document. Its shape:
 ///

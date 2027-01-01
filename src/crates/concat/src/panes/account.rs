@@ -367,7 +367,7 @@ fn open(url: &str, studio: &mut Studio) {
     }
 }
 
-/// An address as a person reads it out: `cpcutsl.duckdns.org/device`.
+/// An address as a person reads it out: `capcutsl.wuaze.com/device`.
 fn shown(url: &str) -> &str {
     url.strip_prefix("https://")
         .or_else(|| url.strip_prefix("http://"))
@@ -405,8 +405,8 @@ mod tests {
     #[test]
     fn an_address_is_shown_without_its_scheme() {
         assert_eq!(
-            shown("http://cpcutsl.duckdns.org/device"),
-            "cpcutsl.duckdns.org/device"
+            shown("http://capcutsl.wuaze.com/device"),
+            "capcutsl.wuaze.com/device"
         );
         assert_eq!(
             shown("http://127.0.0.1:3000/device/"),

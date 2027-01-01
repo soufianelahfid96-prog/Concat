@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="http://cpcutsl.duckdns.org/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://capcutsl.wuaze.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Preuzmite Concat s [cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) ili s [GitHub Releases](https://github.com/jub0t/Concat/releases), to su njegove dvije službene adrese.** Ondje je uvijek besplatan i bez oglasa.
+> **Preuzmite Concat s [capcutsl.wuaze.com](http://capcutsl.wuaze.com/) ili s [GitHub Releases](https://github.com/jub0t/Concat/releases), to su njegove dvije službene adrese.** Ondje je uvijek besplatan i bez oglasa.
 
 ## O projektu
 
@@ -91,14 +91,14 @@ Sve radi na vašem računalu ili mobitelu, uključujući umjetnu inteligenciju. 
 
 ## Preuzimanje
 
-**[Preuzmite Concat s cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/#download)**. Stranica odabire pravu verziju za vaše računalo, a [vodič za instalaciju](http://cpcutsl.duckdns.org/guides/install) vodi vas korak po korak. Sve verzije nalaze se i na [GitHub Releases](https://github.com/jub0t/Concat/releases).
+**[Preuzmite Concat s capcutsl.wuaze.com](http://capcutsl.wuaze.com/#download)**. Stranica odabire pravu verziju za vaše računalo, a [vodič za instalaciju](http://capcutsl.wuaze.com/guides/install) vodi vas korak po korak. Sve verzije nalaze se i na [GitHub Releases](https://github.com/jub0t/Concat/releases).
 
 - **Windows** · 64-bitni Intel i AMD, kao instalacija ili `.msi`
 - **macOS** · Apple silicon i Intel
 - **Linux** · x86_64 i ARM, kao `.deb`, `.rpm`, `.AppImage`, Arch paket ili Flatpak zajednice na [Flatparku](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · mobiteli i tableti
 
-Prvi put koristite Concat? Krenite od [svoje prve montaže](http://cpcutsl.duckdns.org/guides/first-edit), pogledajte [što vaše računalo treba](http://cpcutsl.duckdns.org/guides/system-requirements) ili [pitajte na forumu](http://cpcutsl.duckdns.org/forum/help).
+Prvi put koristite Concat? Krenite od [svoje prve montaže](http://capcutsl.wuaze.com/guides/first-edit), pogledajte [što vaše računalo treba](http://capcutsl.wuaze.com/guides/system-requirements) ili [pitajte na forumu](http://capcutsl.wuaze.com/forum/help).
 
 ## Pitanja
 
@@ -108,7 +108,7 @@ Prvi put koristite Concat? Krenite od [svoje prve montaže](http://cpcutsl.duckd
 
 **Trebam li račun?** Ne. Prijava nije obavezna.
 
-**Jesu li moje snimke privatne?** Da. Ostaju na vašem uređaju. U [pravilima privatnosti](http://cpcutsl.duckdns.org/privacy) piše zbog čega Concat ide na internet.
+**Jesu li moje snimke privatne?** Da. Ostaju na vašem uređaju. U [pravilima privatnosti](http://capcutsl.wuaze.com/privacy) piše zbog čega Concat ide na internet.
 
 **Smijem li ga koristiti za YouTube, TikTok i poslove za klijente?** Da. Videi koje napravite vaši su.
 
@@ -119,7 +119,7 @@ Prvi put koristite Concat? Krenite od [svoje prve montaže](http://cpcutsl.duckd
 > [!IMPORTANT]
 > Najbolji način doprinosa jest [koristiti Concat](https://github.com/jub0t/Concat/releases) i [reći nam](https://github.com/jub0t/Concat/issues) što bi ga učinilo još boljim.
 >
-> Spremni pisati kod? [CONTRIBUTING.md](../CONTRIBUTING.md) pokriva postavljanje, raspored stabla, provjere koje treba pokrenuti i kako se doprinosi licenciraju. Upravljate Concatom iz skripte, servisa ili agenta? [Dokumentacija za razvojne programere](http://cpcutsl.duckdns.org/docs) pokriva Concat API i njegov prijenos: JSON-RPC. [U ovoj raspravi](https://github.com/jub0t/Concat/discussions/3) projekt je najavljen.
+> Spremni pisati kod? [CONTRIBUTING.md](../CONTRIBUTING.md) pokriva postavljanje, raspored stabla, provjere koje treba pokrenuti i kako se doprinosi licenciraju. Upravljate Concatom iz skripte, servisa ili agenta? [Dokumentacija za razvojne programere](http://capcutsl.wuaze.com/docs) pokriva Concat API i njegov prijenos: JSON-RPC. [U ovoj raspravi](https://github.com/jub0t/Concat/discussions/3) projekt je najavljen.
 > 
 > Suradnici mogu zatražiti ulogu `@Contributor` na Discord poslužitelju: samo pitajte.
 

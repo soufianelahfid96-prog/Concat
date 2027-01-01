@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="http://cpcutsl.duckdns.org/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://capcutsl.wuaze.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Tải Concat từ [cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) hoặc [GitHub Releases](https://github.com/jub0t/Concat/releases), hai ngôi nhà chính thức của Concat.** Ở đó Concat luôn miễn phí, không quảng cáo.
+> **Tải Concat từ [capcutsl.wuaze.com](http://capcutsl.wuaze.com/) hoặc [GitHub Releases](https://github.com/jub0t/Concat/releases), hai ngôi nhà chính thức của Concat.** Ở đó Concat luôn miễn phí, không quảng cáo.
 
 ## Giới thiệu
 
@@ -91,14 +91,14 @@ Mọi thứ chạy ngay trên máy tính hoặc điện thoại của bạn, k�
 
 ## Tải về
 
-**[Tải Concat từ cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/#download)**. Trang sẽ chọn đúng phiên bản cho máy của bạn, và [hướng dẫn cài đặt](http://cpcutsl.duckdns.org/guides/install) đưa bạn đi từng bước. Mọi phiên bản cũng có trên [GitHub Releases](https://github.com/jub0t/Concat/releases).
+**[Tải Concat từ capcutsl.wuaze.com](http://capcutsl.wuaze.com/#download)**. Trang sẽ chọn đúng phiên bản cho máy của bạn, và [hướng dẫn cài đặt](http://capcutsl.wuaze.com/guides/install) đưa bạn đi từng bước. Mọi phiên bản cũng có trên [GitHub Releases](https://github.com/jub0t/Concat/releases).
 
 - **Windows** · Intel và AMD 64-bit, dạng bộ cài hoặc `.msi`
 - **macOS** · Apple silicon và Intel
 - **Linux** · x86_64 và ARM, dạng `.deb`, `.rpm`, `.AppImage`, gói Arch hoặc Flatpak của cộng đồng trên [Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · điện thoại và máy tính bảng
 
-Mới dùng Concat? Hãy bắt đầu với [bản dựng đầu tiên](http://cpcutsl.duckdns.org/guides/first-edit), xem [máy tính của bạn cần gì](http://cpcutsl.duckdns.org/guides/system-requirements) hoặc [hỏi trên diễn đàn](http://cpcutsl.duckdns.org/forum/help).
+Mới dùng Concat? Hãy bắt đầu với [bản dựng đầu tiên](http://capcutsl.wuaze.com/guides/first-edit), xem [máy tính của bạn cần gì](http://capcutsl.wuaze.com/guides/system-requirements) hoặc [hỏi trên diễn đàn](http://capcutsl.wuaze.com/forum/help).
 
 ## Câu hỏi thường gặp
 
@@ -108,7 +108,7 @@ Mới dùng Concat? Hãy bắt đầu với [bản dựng đầu tiên](http://c
 
 **Có cần tài khoản không?** Không. Đăng nhập là tùy chọn.
 
-**Video của tôi có riêng tư không?** Có. Video ở lại trên thiết bị của bạn. [Chính sách quyền riêng tư](http://cpcutsl.duckdns.org/privacy) cho biết Concat kết nối mạng để làm gì.
+**Video của tôi có riêng tư không?** Có. Video ở lại trên thiết bị của bạn. [Chính sách quyền riêng tư](http://capcutsl.wuaze.com/privacy) cho biết Concat kết nối mạng để làm gì.
 
 **Tôi có thể dùng cho YouTube, TikTok và công việc cho khách không?** Được. Video bạn làm ra là của bạn.
 
@@ -119,7 +119,7 @@ Mới dùng Concat? Hãy bắt đầu với [bản dựng đầu tiên](http://c
 > [!IMPORTANT]
 > Cách đóng góp tốt nhất là [dùng Concat](https://github.com/jub0t/Concat/releases) và [cho chúng tôi biết](https://github.com/jub0t/Concat/issues) điều gì sẽ giúp nó tốt hơn nữa.
 >
-> Sẵn sàng viết mã? [CONTRIBUTING.md](../CONTRIBUTING.md) mô tả cách thiết lập, bố cục cây mã nguồn, các kiểm tra cần chạy và cách cấp phép cho đóng góp. Điều khiển Concat từ script, dịch vụ hay tác nhân? [Tài liệu dành cho nhà phát triển](http://cpcutsl.duckdns.org/docs) mô tả API của Concat và phương thức truyền tải: JSON-RPC. [Thảo luận này](https://github.com/jub0t/Concat/discussions/3) là nơi dự án được công bố.
+> Sẵn sàng viết mã? [CONTRIBUTING.md](../CONTRIBUTING.md) mô tả cách thiết lập, bố cục cây mã nguồn, các kiểm tra cần chạy và cách cấp phép cho đóng góp. Điều khiển Concat từ script, dịch vụ hay tác nhân? [Tài liệu dành cho nhà phát triển](http://capcutsl.wuaze.com/docs) mô tả API của Concat và phương thức truyền tải: JSON-RPC. [Thảo luận này](https://github.com/jub0t/Concat/discussions/3) là nơi dự án được công bố.
 > 
 > Người đóng góp có thể nhận vai trò `@Contributor` trên máy chủ Discord: chỉ cần hỏi.
 

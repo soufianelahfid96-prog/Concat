@@ -51,7 +51,7 @@ pub fn mirror(file: &str) -> String {
 /// the shelf is asked for and never at startup. The schema, and where the
 /// files go, is `docs/AUDIO_LIBRARY.md`.
 pub const SOUNDS_MANIFEST: &str =
-    "http://cpcutsl.duckdns.org/audio/manifest.json";
+    "http://capcutsl.wuaze.com/audio/manifest.json";
 
 /// The repository the sounds live in.
 pub const SOUNDS_REPO: &str = "SL/assets";
@@ -65,7 +65,7 @@ pub const SOUNDS_RELEASE: &str = "audio-v1";
 /// whichever answers.
 pub fn sound_sources(file: &str) -> Vec<String> {
     vec![
-        format!("http://cpcutsl.duckdns.org/audio/{file}"),
+        format!("http://capcutsl.wuaze.com/audio/{file}"),
     ]
 }
 

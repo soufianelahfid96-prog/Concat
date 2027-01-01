@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="http://cpcutsl.duckdns.org/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://capcutsl.wuaze.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **احصل على Concat من [cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) أو من [GitHub Releases](https://github.com/jub0t/Concat/releases)، فهما موطناه الرسميان.** هو هناك مجاني دائمًا وبلا إعلانات.
+> **احصل على Concat من [capcutsl.wuaze.com](http://capcutsl.wuaze.com/) أو من [GitHub Releases](https://github.com/jub0t/Concat/releases)، فهما موطناه الرسميان.** هو هناك مجاني دائمًا وبلا إعلانات.
 
 ## نبذة
 
@@ -91,14 +91,14 @@ Concat محرر فيديو مجاني ومفتوح المصدر لأنظمة Win
 
 ## التنزيل
 
-**[نزّل Concat من cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/#download)**. تختار الصفحة الإصدار المناسب لحاسوبك، ويأخذك [دليل التثبيت](http://cpcutsl.duckdns.org/guides/install) خطوة بخطوة. وكل الإصدارات موجودة أيضًا على [GitHub Releases](https://github.com/jub0t/Concat/releases).
+**[نزّل Concat من capcutsl.wuaze.com](http://capcutsl.wuaze.com/#download)**. تختار الصفحة الإصدار المناسب لحاسوبك، ويأخذك [دليل التثبيت](http://capcutsl.wuaze.com/guides/install) خطوة بخطوة. وكل الإصدارات موجودة أيضًا على [GitHub Releases](https://github.com/jub0t/Concat/releases).
 
 - **Windows** · معالجات Intel وAMD بمعمارية 64 بت، كبرنامج إعداد أو ملف `.msi`
 - **macOS** · Apple silicon وIntel
 - **Linux** · x86_64 وARM، بصيغة `.deb` أو `.rpm` أو `.AppImage` أو حزمة Arch، أو Flatpak مجتمعي على [Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · الهواتف والأجهزة اللوحية
 
-جديد على Concat؟ ابدأ بـ[أول مونتاج لك](http://cpcutsl.duckdns.org/guides/first-edit)، واطّلع على [ما يحتاجه حاسوبك](http://cpcutsl.duckdns.org/guides/system-requirements)، أو [اسأل في المنتدى](http://cpcutsl.duckdns.org/forum/help).
+جديد على Concat؟ ابدأ بـ[أول مونتاج لك](http://capcutsl.wuaze.com/guides/first-edit)، واطّلع على [ما يحتاجه حاسوبك](http://capcutsl.wuaze.com/guides/system-requirements)، أو [اسأل في المنتدى](http://capcutsl.wuaze.com/forum/help).
 
 ## أسئلة
 
@@ -108,7 +108,7 @@ Concat محرر فيديو مجاني ومفتوح المصدر لأنظمة Win
 
 **هل أحتاج إلى حساب؟** لا. تسجيل الدخول اختياري.
 
-**هل لقطاتي خاصة؟** نعم. تبقى على جهازك. وتوضح [سياسة الخصوصية](http://cpcutsl.duckdns.org/privacy) الأغراض التي يتصل Concat بالإنترنت من أجلها.
+**هل لقطاتي خاصة؟** نعم. تبقى على جهازك. وتوضح [سياسة الخصوصية](http://capcutsl.wuaze.com/privacy) الأغراض التي يتصل Concat بالإنترنت من أجلها.
 
 **هل أستطيع استخدامه لـ YouTube وTikTok وأعمال العملاء؟** نعم. الفيديوهات التي تصنعها ملكك.
 
@@ -119,7 +119,7 @@ Concat محرر فيديو مجاني ومفتوح المصدر لأنظمة Win
 > [!IMPORTANT]
 > أفضل طريقة للمساهمة أن [تستخدم Concat](https://github.com/jub0t/Concat/releases) و[تخبرنا](https://github.com/jub0t/Concat/issues) بما يجعله أفضل.
 >
-> مستعد لكتابة الشيفرة؟ يغطي [CONTRIBUTING.md](../CONTRIBUTING.md) الإعداد وبنية الشجرة والفحوصات التي تُشغَّل وكيفية ترخيص المساهمات. تقود Concat من سكربت أو خدمة أو وكيل؟ تغطي [وثائق المطوّرين](http://cpcutsl.duckdns.org/docs) واجهة Concat ووسيلة نقلها: JSON-RPC. [هذه المناقشة](https://github.com/jub0t/Concat/discussions/3) هي حيث أُعلن عن المشروع.
+> مستعد لكتابة الشيفرة؟ يغطي [CONTRIBUTING.md](../CONTRIBUTING.md) الإعداد وبنية الشجرة والفحوصات التي تُشغَّل وكيفية ترخيص المساهمات. تقود Concat من سكربت أو خدمة أو وكيل؟ تغطي [وثائق المطوّرين](http://capcutsl.wuaze.com/docs) واجهة Concat ووسيلة نقلها: JSON-RPC. [هذه المناقشة](https://github.com/jub0t/Concat/discussions/3) هي حيث أُعلن عن المشروع.
 > 
 > يمكن للمساهمين الحصول على دور `@Contributor` في خادم Discord: فقط اطلبه.
 

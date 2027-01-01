@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="http://cpcutsl.duckdns.org/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://capcutsl.wuaze.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Завантажуйте Concat з [cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) або з [GitHub Releases](https://github.com/jub0t/Concat/releases) — це два його офіційні домівки.** Там він завжди безкоштовний і без реклами.
+> **Завантажуйте Concat з [capcutsl.wuaze.com](http://capcutsl.wuaze.com/) або з [GitHub Releases](https://github.com/jub0t/Concat/releases) — це два його офіційні домівки.** Там він завжди безкоштовний і без реклами.
 
 ## Про проєкт
 
@@ -91,14 +91,14 @@ Concat — безкоштовний відеоредактор з відкрит
 
 ## Завантажити
 
-**[Завантажте Concat з cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/#download)**. Сторінка сама підбере потрібну версію для вашого комп’ютера, а [посібник зі встановлення](http://cpcutsl.duckdns.org/guides/install) проведе вас крок за кроком. Усі версії є також у [GitHub Releases](https://github.com/jub0t/Concat/releases).
+**[Завантажте Concat з capcutsl.wuaze.com](http://capcutsl.wuaze.com/#download)**. Сторінка сама підбере потрібну версію для вашого комп’ютера, а [посібник зі встановлення](http://capcutsl.wuaze.com/guides/install) проведе вас крок за кроком. Усі версії є також у [GitHub Releases](https://github.com/jub0t/Concat/releases).
 
 - **Windows** · 64-біт Intel і AMD, інсталятор або `.msi`
 - **macOS** · Apple silicon та Intel
 - **Linux** · x86_64 та ARM: `.deb`, `.rpm`, `.AppImage`, пакунок для Arch або Flatpak від спільноти на [Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · телефони та планшети
 
-Уперше в Concat? Почніть із [першого монтажу](http://cpcutsl.duckdns.org/guides/first-edit), дізнайтеся, [що потрібно вашому комп’ютеру](http://cpcutsl.duckdns.org/guides/system-requirements), або [запитайте на форумі](http://cpcutsl.duckdns.org/forum/help).
+Уперше в Concat? Почніть із [першого монтажу](http://capcutsl.wuaze.com/guides/first-edit), дізнайтеся, [що потрібно вашому комп’ютеру](http://capcutsl.wuaze.com/guides/system-requirements), або [запитайте на форумі](http://capcutsl.wuaze.com/forum/help).
 
 ## Запитання
 
@@ -108,7 +108,7 @@ Concat — безкоштовний відеоредактор з відкрит
 
 **Чи потрібен обліковий запис?** Ні. Вхід за бажанням.
 
-**Мої матеріали залишаються приватними?** Так. Вони залишаються на вашому пристрої. У [політиці конфіденційності](http://cpcutsl.duckdns.org/privacy) сказано, для чого Concat виходить в інтернет.
+**Мої матеріали залишаються приватними?** Так. Вони залишаються на вашому пристрої. У [політиці конфіденційності](http://capcutsl.wuaze.com/privacy) сказано, для чого Concat виходить в інтернет.
 
 **Чи можна використовувати його для YouTube, TikTok і замовлень клієнтів?** Так. Відео, які ви створюєте, належать вам.
 
@@ -119,7 +119,7 @@ Concat — безкоштовний відеоредактор з відкрит
 > [!IMPORTANT]
 > Найкращий спосіб долучитися — [користуватися Concat](https://github.com/jub0t/Concat/releases) і [розповідати нам](https://github.com/jub0t/Concat/issues), що зробить його ще кращим.
 >
-> Готові писати код? У [CONTRIBUTING.md](../CONTRIBUTING.md) описано налаштування, будову дерева, які перевірки запускати та як ліцензуються внески. Керуєте Concat зі скрипту, сервісу чи агента? [Документація для розробників](http://cpcutsl.duckdns.org/docs) описує API Concat та його транспорт: JSON-RPC. [У цьому обговоренні](https://github.com/jub0t/Concat/discussions/3) проєкт було анонсовано.
+> Готові писати код? У [CONTRIBUTING.md](../CONTRIBUTING.md) описано налаштування, будову дерева, які перевірки запускати та як ліцензуються внески. Керуєте Concat зі скрипту, сервісу чи агента? [Документація для розробників](http://capcutsl.wuaze.com/docs) описує API Concat та його транспорт: JSON-RPC. [У цьому обговоренні](https://github.com/jub0t/Concat/discussions/3) проєкт було анонсовано.
 > 
 > Учасники можуть отримати роль `@Contributor` на сервері Discord: достатньо попросити.
 

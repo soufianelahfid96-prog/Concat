@@ -20,7 +20,7 @@
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/191379/daily?language=Rust" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
-  <a href="http://cpcutsl.duckdns.org/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://capcutsl.wuaze.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
 </p>
 
 [🇬🇧 English](../README.md) · [🇩🇪 Deutsch](README.de.md) · [🇪🇸 Español](README.es.md) · [🇫🇷 Français](README.fr.md) · [🇮🇹 Italiano](README.it.md) · [🇳🇱 Nederlands](README.nl.md) · [🇵🇱 Polski](README.pl.md) · [🇧🇷 Português (Brasil)](README.pt-BR.md) · [🇷🇺 Русский](README.ru.md) · [🇺🇦 Українська](README.uk.md) · [🇹🇷 Türkçe](README.tr.md) · [🇦🇿 Azərbaycanca](README.az.md) · [🇭🇷 Hrvatski](README.hr.md) · **🇭🇺 Magyar** · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇹🇭 ไทย](README.th.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇨🇳 简体中文](README.zh-Hans.md) · [🇹🇼 繁體中文](README.zh-TW.md) · [🇸🇦 العربية](README.ar.md) · [🇮🇱 עברית](README.he.md) · [🇮🇷 فارسی](README.fa.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇵🇰 اردو](README.ur.md) · [🇧🇩 বাংলা](README.bn.md)
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **A Concatot a [cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) oldalról vagy a [GitHub Releases](https://github.com/jub0t/Concat/releases) oldalról töltsd le, ez a két hivatalos otthona.** Ott mindig ingyenes és reklámmentes.
+> **A Concatot a [capcutsl.wuaze.com](http://capcutsl.wuaze.com/) oldalról vagy a [GitHub Releases](https://github.com/jub0t/Concat/releases) oldalról töltsd le, ez a két hivatalos otthona.** Ott mindig ingyenes és reklámmentes.
 
 ## A projektről
 
@@ -91,14 +91,14 @@ Minden a saját számítógépeden vagy telefonodon fut, az MI is. Telepítsd, h
 
 ## Letöltés
 
-**[Töltsd le a Concatot a cpcutsl.duckdns.org oldalról](http://cpcutsl.duckdns.org/#download)**. Az oldal kiválasztja a számítógépedhez való változatot, a [telepítési útmutató](http://cpcutsl.duckdns.org/guides/install) pedig lépésről lépésre végigvezet. Minden változat megtalálható a [GitHub Releases](https://github.com/jub0t/Concat/releases) oldalon is.
+**[Töltsd le a Concatot a capcutsl.wuaze.com oldalról](http://capcutsl.wuaze.com/#download)**. Az oldal kiválasztja a számítógépedhez való változatot, a [telepítési útmutató](http://capcutsl.wuaze.com/guides/install) pedig lépésről lépésre végigvezet. Minden változat megtalálható a [GitHub Releases](https://github.com/jub0t/Concat/releases) oldalon is.
 
 - **Windows** · 64 bites Intel és AMD, telepítőként vagy `.msi` fájlként
 - **macOS** · Apple silicon és Intel
 - **Linux** · x86_64 és ARM, `.deb`, `.rpm`, `.AppImage`, Arch-csomag vagy közösségi Flatpak a [Flatparkon](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · telefonok és táblagépek
 
-Új vagy a Concatban? Kezdd az [első vágásoddal](http://cpcutsl.duckdns.org/guides/first-edit), nézd meg, [mire van szüksége a számítógépednek](http://cpcutsl.duckdns.org/guides/system-requirements), vagy [kérdezz a fórumon](http://cpcutsl.duckdns.org/forum/help).
+Új vagy a Concatban? Kezdd az [első vágásoddal](http://capcutsl.wuaze.com/guides/first-edit), nézd meg, [mire van szüksége a számítógépednek](http://capcutsl.wuaze.com/guides/system-requirements), vagy [kérdezz a fórumon](http://capcutsl.wuaze.com/forum/help).
 
 ## Kérdések
 
@@ -108,7 +108,7 @@ Minden a saját számítógépeden vagy telefonodon fut, az MI is. Telepítsd, h
 
 **Kell hozzá fiók?** Nem. A bejelentkezés nem kötelező.
 
-**Privátak maradnak a felvételeim?** Igen. Az eszközödön maradnak. Az [adatvédelmi irányelvek](http://cpcutsl.duckdns.org/privacy) leírják, mire használja a Concat az internetet.
+**Privátak maradnak a felvételeim?** Igen. Az eszközödön maradnak. Az [adatvédelmi irányelvek](http://capcutsl.wuaze.com/privacy) leírják, mire használja a Concat az internetet.
 
 **Használhatom YouTube-hoz, TikTokhoz és ügyfélmunkához?** Igen. Az elkészített videók a tieid.
 
@@ -119,7 +119,7 @@ Minden a saját számítógépeden vagy telefonodon fut, az MI is. Telepítsd, h
 > [!IMPORTANT]
 > A legjobb módja a közreműködésnek, ha [használod a Concatot](https://github.com/jub0t/Concat/releases), és [elmondod nekünk](https://github.com/jub0t/Concat/issues), mi tenné még jobbá.
 >
-> Készen állsz kódot írni? A [CONTRIBUTING.md](../CONTRIBUTING.md) leírja a beállítást, a forrásfa felépítését, a futtatandó ellenőrzéseket és a hozzájárulások licencelését. Szkriptből, szolgáltatásból vagy ügynökből vezérled a Concatot? A [fejlesztői dokumentáció](http://cpcutsl.duckdns.org/docs) bemutatja a Concat API-t és átvitelét: JSON-RPC. [Ebben a beszélgetésben](https://github.com/jub0t/Concat/discussions/3) jelentették be a projektet.
+> Készen állsz kódot írni? A [CONTRIBUTING.md](../CONTRIBUTING.md) leírja a beállítást, a forrásfa felépítését, a futtatandó ellenőrzéseket és a hozzájárulások licencelését. Szkriptből, szolgáltatásból vagy ügynökből vezérled a Concatot? A [fejlesztői dokumentáció](http://capcutsl.wuaze.com/docs) bemutatja a Concat API-t és átvitelét: JSON-RPC. [Ebben a beszélgetésben](https://github.com/jub0t/Concat/discussions/3) jelentették be a projektet.
 > 
 > A közreműködők kérhetik a `@Contributor` szerepet a Discord-szerveren: csak szólj.
 
