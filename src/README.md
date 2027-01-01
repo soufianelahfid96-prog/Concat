@@ -98,7 +98,7 @@ picked, and whether there is a title strip to drag.
 
 The full reference - every method, every edit command, every type, and a
 page per transport - lives on the website at
-[concatapp.com/docs](https://concatapp.com/docs). What follows
+[SL.com/docs](https://SL.com/docs). What follows
 is the short version.
 
 Everything the window does to a project, a script can do through the Concat
