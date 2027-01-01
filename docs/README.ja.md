@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://concatapp.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="https://SL.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Concat は公式の 2 か所、[concatapp.com](https://concatapp.com/) か [GitHub Releases](https://github.com/jub0t/Concat/releases) から入手してください。** そこではいつでも無料で、広告もありません。
+> **Concat は公式の 2 か所、[SL.com](https://SL.com/) か [GitHub Releases](https://github.com/jub0t/Concat/releases) から入手してください。** そこではいつでも無料で、広告もありません。
 
 ## 概要
 
@@ -91,14 +91,14 @@ AI を含め、すべてがお使いのパソコンやスマートフォンの�
 
 ## ダウンロード
 
-**[concatapp.com から Concat をダウンロード](https://concatapp.com/#download)**。お使いのパソコンに合った版をページが選んでくれます。[インストールガイド](https://concatapp.com/guides/install) を見れば、順を追って進められます。すべての版は [GitHub Releases](https://github.com/jub0t/Concat/releases) にもあります。
+**[SL.com から Concat をダウンロード](https://SL.com/#download)**。お使いのパソコンに合った版をページが選んでくれます。[インストールガイド](https://SL.com/guides/install) を見れば、順を追って進められます。すべての版は [GitHub Releases](https://github.com/jub0t/Concat/releases) にもあります。
 
 - **Windows** · 64 ビットの Intel と AMD、セットアップ版または `.msi`
 - **macOS** · Apple シリコンと Intel
 - **Linux** · x86_64 と ARM。`.deb`、`.rpm`、`.AppImage`、Arch パッケージ、または [Flatpark](https://flatpark.org/apps/app.concat.editor/) のコミュニティ版 Flatpak
 - **Android** · スマートフォンとタブレット
 
-Concat は初めてですか。まずは [はじめての編集](https://concatapp.com/guides/first-edit) からどうぞ。[必要な動作環境](https://concatapp.com/guides/system-requirements) の確認や、[フォーラムでの質問](https://concatapp.com/forum/help) もできます。
+Concat は初めてですか。まずは [はじめての編集](https://SL.com/guides/first-edit) からどうぞ。[必要な動作環境](https://SL.com/guides/system-requirements) の確認や、[フォーラムでの質問](https://SL.com/forum/help) もできます。
 
 ## よくある質問
 
@@ -108,7 +108,7 @@ Concat は初めてですか。まずは [はじめての編集](https://concata
 
 **アカウントは必要ですか。** いいえ。サインインは任意です。
 
-**素材のプライバシーは守られますか。** はい。素材は端末の中にとどまります。Concat がどんなときに通信するかは、[プライバシーポリシー](https://concatapp.com/privacy) に書いてあります。
+**素材のプライバシーは守られますか。** はい。素材は端末の中にとどまります。Concat がどんなときに通信するかは、[プライバシーポリシー](https://SL.com/privacy) に書いてあります。
 
 **YouTube、TikTok、仕事の案件に使えますか。** はい。作った動画はあなたのものです。
 
@@ -119,7 +119,7 @@ Concat は初めてですか。まずは [はじめての編集](https://concata
 > [!IMPORTANT]
 > いちばんの貢献は、[Concat を使って](https://github.com/jub0t/Concat/releases)、もっと良くするためのアイデアを[私たちに教えていただくこと](https://github.com/jub0t/Concat/issues)です。
 >
-> コードを書く準備ができたら、[CONTRIBUTING.md](../CONTRIBUTING.md) にセットアップ、ツリーの構成、実行すべきチェック、貢献のライセンスがまとまっています。スクリプトやサービス、エージェントから Concat を動かすなら、[開発者向けドキュメント](https://concatapp.com/docs) に Concat API とそのトランスポート (JSON-RPC) があります。プロジェクトは [この Discussion](https://github.com/jub0t/Concat/discussions/3) で発表されました。
+> コードを書く準備ができたら、[CONTRIBUTING.md](../CONTRIBUTING.md) にセットアップ、ツリーの構成、実行すべきチェック、貢献のライセンスがまとまっています。スクリプトやサービス、エージェントから Concat を動かすなら、[開発者向けドキュメント](https://SL.com/docs) に Concat API とそのトランスポート (JSON-RPC) があります。プロジェクトは [この Discussion](https://github.com/jub0t/Concat/discussions/3) で発表されました。
 > 
 > 貢献者は Discord サーバーで `@Contributor` ロールを受け取れます。声をかけてください。
 
