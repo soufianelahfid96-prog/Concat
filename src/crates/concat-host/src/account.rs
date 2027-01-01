@@ -22,7 +22,7 @@ use serde::Deserialize;
 use crate::net::{Failure, Trust};
 
 /// Where the Hub is.
-const HUB: &str = "https://concatapp.com";
+const HUB: &str = "https://SL.com";
 
 /// Who Concat says it is when it asks for a code.
 const CLIENT: &str = if cfg!(target_os = "android") {
@@ -897,8 +897,8 @@ mod tests {
         (Hub::at(&base), asked)
     }
 
-    const CODE: &str = r#"{"device_code":"secret","user_code":"ABCD2345","verification_uri":"https://concatapp.com/device","verification_uri_complete":"https://concatapp.com/device?user_code=ABCD2345","expires_in":600,"interval":0}"#;
-    const ME: &str = r#"{"user":{"id":"1","name":"Ada Lovelace","username":"ada","avatarUrl":null,"profileUrl":"https://concatapp.com/u/ada","later":1},"features":["marketplace","publish","new"],"session":{}}"#;
+    const CODE: &str = r#"{"device_code":"secret","user_code":"ABCD2345","verification_uri":"https://SL.com/device","verification_uri_complete":"https://SL.com/device?user_code=ABCD2345","expires_in":600,"interval":0}"#;
+    const ME: &str = r#"{"user":{"id":"1","name":"Ada Lovelace","username":"ada","avatarUrl":null,"profileUrl":"https://SL.com/u/ada","later":1},"features":["marketplace","publish","new"],"session":{}}"#;
 
     fn store() -> (Store, tempfile::TempDir) {
         let folder = tempfile::tempdir().expect("a folder");
@@ -913,7 +913,7 @@ mod tests {
         let (hub, asked) = hub(vec![(200, "", CODE)]);
         let code = hub.ask().expect("a code");
         assert_eq!(code.code, "ABCD-2345");
-        assert_eq!(code.link, "https://concatapp.com/device?user_code=ABCD2345");
+        assert_eq!(code.link, "https://SL.com/device?user_code=ABCD2345");
         assert_eq!(code.lasts, Duration::from_secs(600));
         let asked = asked.lock().expect("the list");
         assert_eq!(asked[0].line, "POST /api/auth/device/code HTTP/1.1");
@@ -1000,13 +1000,13 @@ mod tests {
     #[test]
     fn only_a_page_of_the_hub_is_ever_opened() {
         let hub = Hub::at("http://127.0.0.1:1");
-        for page in ["https://concatapp.com/device", "http://127.0.0.1:1/u/ada"] {
+        for page in ["https://SL.com/device", "http://127.0.0.1:1/u/ada"] {
             assert_eq!(hub.page(page.to_owned()).as_deref(), Some(page));
         }
         for page in [
-            "https://concatapp.com.other.site/device",
-            "https://concatapp.com@other.site/device",
-            "http://concatapp.com/device",
+            "https://SL.com.other.site/device",
+            "https://SL.com@other.site/device",
+            "http://SL.com/device",
             "file:///Applications/Calculator.app",
             "u",
             "",
@@ -1038,7 +1038,7 @@ mod tests {
 
     #[test]
     fn a_sign_in_closed_here_stops_asking() {
-        let slow = r#"{"device_code":"secret","user_code":"ABCD2345","verification_uri":"https://concatapp.com/device","verification_uri_complete":"https://concatapp.com/device?user_code=ABCD2345","expires_in":600,"interval":30}"#;
+        let slow = r#"{"device_code":"secret","user_code":"ABCD2345","verification_uri":"https://SL.com/device","verification_uri_complete":"https://SL.com/device?user_code=ABCD2345","expires_in":600,"interval":30}"#;
         let (hub, asked) = hub(vec![(200, "", slow)]);
         let (store, _folder) = store();
         let (tx, rx) = mpsc::channel();
