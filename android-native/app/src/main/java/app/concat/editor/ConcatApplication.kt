@@ -18,7 +18,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 
 /** One editor per process: the API, and the export that outlives any screen. */
-class ConcatApplication : Application() {
+class SLApplication : Application() {
     override fun attachBaseContext(base: Context) = super.attachBaseContext(AppLanguage.wrap(base))
 
     /** Work that belongs to the process, not to a screen: an export, a save on the way out. */
@@ -46,4 +46,4 @@ class ConcatApplication : Application() {
     val mediaDir: File get() = File(filesDir, "media").apply { mkdirs() }
 }
 
-val Context.concat: ConcatApplication get() = applicationContext as ConcatApplication
+val Context.concat: SLApplication get() = applicationContext as SLApplication
