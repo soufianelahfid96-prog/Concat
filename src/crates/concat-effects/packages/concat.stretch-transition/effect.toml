@@ -1,0 +1,14 @@
+format = 2
+
+[effect]
+id = "concat.stretch-transition"
+name = "Stretch"
+kind = "transition"
+category = "Zoom"
+order = 13
+aliases = ["caprocket", "capcut"]
+description = "The last shot squeezes to a line and the next stretches open from it."
+
+[transition]
+fallback = "cross-fade"
+entry = "effect.wgsl"
