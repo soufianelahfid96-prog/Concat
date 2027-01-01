@@ -23,7 +23,7 @@
     </queries>
 
     <application
-        android:name=".ConcatApplication"
+        android:name=".SLApplication"
         android:label="Concat"
         android:icon="@mipmap/ic_launcher"
         android:localeConfig="@xml/locales_config"
