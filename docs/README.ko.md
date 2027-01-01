@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://concatapp.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="https://SL.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Concat은 두 곳의 공식 배포처인 [concatapp.com](https://concatapp.com/) 또는 [GitHub Releases](https://github.com/jub0t/Concat/releases)에서 받으세요.** 그곳에서는 언제나 무료이며 광고가 없습니다.
+> **Concat은 두 곳의 공식 배포처인 [SL.com](https://SL.com/) 또는 [GitHub Releases](https://github.com/jub0t/Concat/releases)에서 받으세요.** 그곳에서는 언제나 무료이며 광고가 없습니다.
 
 ## 소개
 
@@ -91,14 +91,14 @@ AI를 포함한 모든 기능이 여러분의 컴퓨터나 휴대폰에서 바�
 
 ## 다운로드
 
-**[concatapp.com에서 Concat 내려받기](https://concatapp.com/#download)**. 페이지가 여러분의 컴퓨터에 맞는 버전을 골라 주고, [설치 안내](https://concatapp.com/guides/install)가 차근차근 도와드립니다. 모든 버전은 [GitHub Releases](https://github.com/jub0t/Concat/releases)에도 있습니다.
+**[SL.com에서 Concat 내려받기](https://SL.com/#download)**. 페이지가 여러분의 컴퓨터에 맞는 버전을 골라 주고, [설치 안내](https://SL.com/guides/install)가 차근차근 도와드립니다. 모든 버전은 [GitHub Releases](https://github.com/jub0t/Concat/releases)에도 있습니다.
 
 - **Windows** · 64비트 Intel 및 AMD, 설치 프로그램 또는 `.msi`
 - **macOS** · Apple 실리콘과 Intel
 - **Linux** · x86_64 및 ARM. `.deb`, `.rpm`, `.AppImage`, Arch 패키지, 또는 [Flatpark](https://flatpark.org/apps/app.concat.editor/)의 커뮤니티 Flatpak
 - **Android** · 휴대폰과 태블릿
 
-Concat이 처음이신가요? [첫 편집](https://concatapp.com/guides/first-edit)부터 시작하고, [컴퓨터에 필요한 사양](https://concatapp.com/guides/system-requirements)을 확인하거나, [포럼에 질문](https://concatapp.com/forum/help)해 보세요.
+Concat이 처음이신가요? [첫 편집](https://SL.com/guides/first-edit)부터 시작하고, [컴퓨터에 필요한 사양](https://SL.com/guides/system-requirements)을 확인하거나, [포럼에 질문](https://SL.com/forum/help)해 보세요.
 
 ## 자주 묻는 질문
 
@@ -108,7 +108,7 @@ Concat이 처음이신가요? [첫 편집](https://concatapp.com/guides/first-ed
 
 **계정이 필요한가요?** 아니요. 로그인은 선택 사항입니다.
 
-**제 영상은 비공개로 유지되나요?** 네. 영상은 기기에 그대로 있습니다. Concat이 어떤 때 인터넷에 접속하는지는 [개인정보 처리방침](https://concatapp.com/privacy)에 나와 있습니다.
+**제 영상은 비공개로 유지되나요?** 네. 영상은 기기에 그대로 있습니다. Concat이 어떤 때 인터넷에 접속하는지는 [개인정보 처리방침](https://SL.com/privacy)에 나와 있습니다.
 
 **YouTube, TikTok, 의뢰 작업에 써도 되나요?** 네. 만든 영상은 여러분의 것입니다.
 
@@ -119,7 +119,7 @@ Concat이 처음이신가요? [첫 편집](https://concatapp.com/guides/first-ed
 > [!IMPORTANT]
 > 가장 좋은 기여는 [Concat을 사용해 보고](https://github.com/jub0t/Concat/releases), 더 좋아지려면 무엇이 필요한지 [저희에게 알려 주시는 것](https://github.com/jub0t/Concat/issues)입니다.
 >
-> 코드를 쓸 준비가 되셨나요? [CONTRIBUTING.md](../CONTRIBUTING.md)에 설정, 트리 구조, 실행할 검사, 기여의 라이선스가 적혀 있습니다. 스크립트, 서비스, 에이전트에서 Concat을 다루시나요? [개발자 문서](https://concatapp.com/docs)에 Concat API와 전송 방식(JSON-RPC)이 있습니다. 프로젝트는 [이 Discussion](https://github.com/jub0t/Concat/discussions/3)에서 공개되었습니다.
+> 코드를 쓸 준비가 되셨나요? [CONTRIBUTING.md](../CONTRIBUTING.md)에 설정, 트리 구조, 실행할 검사, 기여의 라이선스가 적혀 있습니다. 스크립트, 서비스, 에이전트에서 Concat을 다루시나요? [개발자 문서](https://SL.com/docs)에 Concat API와 전송 방식(JSON-RPC)이 있습니다. 프로젝트는 [이 Discussion](https://github.com/jub0t/Concat/discussions/3)에서 공개되었습니다.
 > 
 > 기여자는 Discord 서버에서 `@Contributor` 역할을 받을 수 있습니다. 요청만 하세요.
 
