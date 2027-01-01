@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://concatapp.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="https://SL.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Скачивайте Concat с [concatapp.com](https://concatapp.com/) или из [GitHub Releases](https://github.com/jub0t/Concat/releases) — это два его официальных дома.** Там он всегда бесплатный и без рекламы.
+> **Скачивайте Concat с [SL.com](https://SL.com/) или из [GitHub Releases](https://github.com/jub0t/Concat/releases) — это два его официальных дома.** Там он всегда бесплатный и без рекламы.
 
 ## О проекте
 
@@ -91,14 +91,14 @@ Concat — бесплатный видеоредактор с открытым �
 
 ## Скачать
 
-**[Скачайте Concat с concatapp.com](https://concatapp.com/#download)**. Страница сама подберёт подходящую версию для вашего компьютера, а [руководство по установке](https://concatapp.com/guides/install) проведёт вас шаг за шагом. Все версии есть и в [GitHub Releases](https://github.com/jub0t/Concat/releases).
+**[Скачайте Concat с SL.com](https://SL.com/#download)**. Страница сама подберёт подходящую версию для вашего компьютера, а [руководство по установке](https://SL.com/guides/install) проведёт вас шаг за шагом. Все версии есть и в [GitHub Releases](https://github.com/jub0t/Concat/releases).
 
 - **Windows** · 64-бит Intel и AMD, установщик или `.msi`
 - **macOS** · Apple silicon и Intel
 - **Linux** · x86_64 и ARM: `.deb`, `.rpm`, `.AppImage`, пакет для Arch или Flatpak от сообщества на [Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · телефоны и планшеты
 
-Впервые в Concat? Начните с [первого монтажа](https://concatapp.com/guides/first-edit), узнайте, [что нужно вашему компьютеру](https://concatapp.com/guides/system-requirements), или [спросите на форуме](https://concatapp.com/forum/help).
+Впервые в Concat? Начните с [первого монтажа](https://SL.com/guides/first-edit), узнайте, [что нужно вашему компьютеру](https://SL.com/guides/system-requirements), или [спросите на форуме](https://SL.com/forum/help).
 
 ## Вопросы
 
@@ -108,7 +108,7 @@ Concat — бесплатный видеоредактор с открытым �
 
 **Нужен ли аккаунт?** Нет. Вход по желанию.
 
-**Мои материалы остаются приватными?** Да. Они остаются на вашем устройстве. В [политике конфиденциальности](https://concatapp.com/privacy) сказано, для чего Concat выходит в интернет.
+**Мои материалы остаются приватными?** Да. Они остаются на вашем устройстве. В [политике конфиденциальности](https://SL.com/privacy) сказано, для чего Concat выходит в интернет.
 
 **Можно использовать его для YouTube, TikTok и заказов клиентов?** Да. Видео, которые вы делаете, принадлежат вам.
 
@@ -119,7 +119,7 @@ Concat — бесплатный видеоредактор с открытым �
 > [!IMPORTANT]
 > Лучший способ помочь — [пользоваться Concat](https://github.com/jub0t/Concat/releases) и [рассказывать нам](https://github.com/jub0t/Concat/issues), что сделает его ещё лучше.
 >
-> Готовы писать код? В [CONTRIBUTING.md](../CONTRIBUTING.md) описаны настройка, устройство дерева, какие проверки запускать и как лицензируются вклады. Управляете Concat из скрипта, сервиса или агента? [Документация для разработчиков](https://concatapp.com/docs) описывает API Concat и его транспорт: JSON-RPC. [В этом обсуждении](https://github.com/jub0t/Concat/discussions/3) проект был анонсирован.
+> Готовы писать код? В [CONTRIBUTING.md](../CONTRIBUTING.md) описаны настройка, устройство дерева, какие проверки запускать и как лицензируются вклады. Управляете Concat из скрипта, сервиса или агента? [Документация для разработчиков](https://SL.com/docs) описывает API Concat и его транспорт: JSON-RPC. [В этом обсуждении](https://github.com/jub0t/Concat/discussions/3) проект был анонсирован.
 > 
 > Участники могут получить роль `@Contributor` на сервере Discord: достаточно попросить.
 
