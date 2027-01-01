@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://concatapp.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="https://SL.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Hol dir Concat auf [concatapp.com](https://concatapp.com/) oder bei [GitHub Releases](https://github.com/jub0t/Concat/releases), seinen zwei offiziellen Adressen.** Dort ist es immer kostenlos und werbefrei.
+> **Hol dir Concat auf [SL.com](https://SL.com/) oder bei [GitHub Releases](https://github.com/jub0t/Concat/releases), seinen zwei offiziellen Adressen.** Dort ist es immer kostenlos und werbefrei.
 
 ## Über Concat
 
@@ -91,14 +91,14 @@ Alles läuft auf deinem eigenen Computer oder Handy, auch die KI. Installieren, 
 
 ## Download
 
-**[Lade Concat auf concatapp.com herunter](https://concatapp.com/#download)**. Die Seite wählt die richtige Version für deinen Computer, und die [Installationsanleitung](https://concatapp.com/guides/install) führt dich Schritt für Schritt durch. Jede Version gibt es auch bei [GitHub Releases](https://github.com/jub0t/Concat/releases).
+**[Lade Concat auf SL.com herunter](https://SL.com/#download)**. Die Seite wählt die richtige Version für deinen Computer, und die [Installationsanleitung](https://SL.com/guides/install) führt dich Schritt für Schritt durch. Jede Version gibt es auch bei [GitHub Releases](https://github.com/jub0t/Concat/releases).
 
 - **Windows** · 64-Bit Intel und AMD, als Setup oder `.msi`
 - **macOS** · Apple Silicon und Intel
 - **Linux** · x86_64 und ARM, als `.deb`, `.rpm`, `.AppImage`, Arch-Paket oder Community-Flatpak auf [Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · Telefone und Tablets
 
-Neu bei Concat? Starte mit [deinem ersten Schnitt](https://concatapp.com/guides/first-edit), schau nach, [was dein Computer braucht](https://concatapp.com/guides/system-requirements), oder [frag im Forum](https://concatapp.com/forum/help).
+Neu bei Concat? Starte mit [deinem ersten Schnitt](https://SL.com/guides/first-edit), schau nach, [was dein Computer braucht](https://SL.com/guides/system-requirements), oder [frag im Forum](https://SL.com/forum/help).
 
 ## Fragen
 
@@ -108,7 +108,7 @@ Neu bei Concat? Starte mit [deinem ersten Schnitt](https://concatapp.com/guides/
 
 **Brauche ich ein Konto?** Nein. Die Anmeldung ist freiwillig.
 
-**Bleibt mein Material privat?** Ja. Es bleibt auf deinem Gerät. In der [Datenschutzerklärung](https://concatapp.com/privacy) steht, wofür Concat online geht.
+**Bleibt mein Material privat?** Ja. Es bleibt auf deinem Gerät. In der [Datenschutzerklärung](https://SL.com/privacy) steht, wofür Concat online geht.
 
 **Kann ich es für YouTube, TikTok und Kundenaufträge nutzen?** Ja. Die Videos, die du machst, gehören dir.
 
@@ -119,7 +119,7 @@ Neu bei Concat? Starte mit [deinem ersten Schnitt](https://concatapp.com/guides/
 > [!IMPORTANT]
 > Am besten hilfst du, indem du [Concat benutzt](https://github.com/jub0t/Concat/releases) und [uns sagst](https://github.com/jub0t/Concat/issues), was es noch besser machen würde.
 >
-> Bereit, Code zu schreiben? [CONTRIBUTING.md](../CONTRIBUTING.md) beschreibt die Einrichtung, den Aufbau des Baums, die auszuführenden Prüfungen und wie Beiträge lizenziert werden. Du steuerst Concat aus einem Skript, einem Dienst oder einem Agenten? [Die Entwicklerdokumentation](https://concatapp.com/docs) beschreibt die Concat-API und ihren Transport: JSON-RPC. [In dieser Discussion](https://github.com/jub0t/Concat/discussions/3) wurde das Projekt angekündigt.
+> Bereit, Code zu schreiben? [CONTRIBUTING.md](../CONTRIBUTING.md) beschreibt die Einrichtung, den Aufbau des Baums, die auszuführenden Prüfungen und wie Beiträge lizenziert werden. Du steuerst Concat aus einem Skript, einem Dienst oder einem Agenten? [Die Entwicklerdokumentation](https://SL.com/docs) beschreibt die Concat-API und ihren Transport: JSON-RPC. [In dieser Discussion](https://github.com/jub0t/Concat/discussions/3) wurde das Projekt angekündigt.
 > 
 > Mitwirkende können sich auf dem Discord-Server eine `@Contributor`-Rolle holen: einfach danach fragen.
 
