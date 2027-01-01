@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://SL.com/"><img src="assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://cpcutsl.duckdns.org/"><img src="assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -44,7 +44,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Get Concat from [SL.com](https://SL.com/) or [GitHub Releases](https://github.com/jub0t/Concat/releases), its two official homes.** It is always free there, with no ads.
+> **Get Concat from [cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) or [GitHub Releases](https://github.com/jub0t/Concat/releases), its two official homes.** It is always free there, with no ads.
 
 ## About
 
@@ -93,14 +93,14 @@ Everything runs on your own computer or phone, the AI included. Install it, drop
 
 ## Download
 
-**[Download Concat from SL.com](https://SL.com/#download)**. The page picks the right version for your computer, and the [install guide](https://SL.com/guides/install) takes you through it step by step. Every version is also on [GitHub Releases](https://github.com/jub0t/Concat/releases).
+**[Download Concat from cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/#download)**. The page picks the right version for your computer, and the [install guide](http://cpcutsl.duckdns.org/guides/install) takes you through it step by step. Every version is also on [GitHub Releases](https://github.com/jub0t/Concat/releases).
 
 - **Windows** · 64-bit Intel and AMD, as a setup or an `.msi`
 - **macOS** · Apple silicon and Intel
 - **Linux** · x86_64 and ARM, as `.deb`, `.rpm`, `.AppImage`, an Arch package, or a community Flatpak on [Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · phones and tablets
 
-New to Concat? Start with [your first edit](https://SL.com/guides/first-edit), see [what your computer needs](https://SL.com/guides/system-requirements), or [ask on the forum](https://SL.com/forum/help).
+New to Concat? Start with [your first edit](http://cpcutsl.duckdns.org/guides/first-edit), see [what your computer needs](http://cpcutsl.duckdns.org/guides/system-requirements), or [ask on the forum](http://cpcutsl.duckdns.org/forum/help).
 
 ## Questions
 
@@ -110,7 +110,7 @@ New to Concat? Start with [your first edit](https://SL.com/guides/first-edit), s
 
 **Do I need an account?** No. Signing in is optional.
 
-**Is my footage private?** Yes. It stays on your device. The [privacy policy](https://SL.com/privacy) says what Concat goes online for.
+**Is my footage private?** Yes. It stays on your device. The [privacy policy](http://cpcutsl.duckdns.org/privacy) says what Concat goes online for.
 
 **Can I use it for YouTube, TikTok and client work?** Yes. The videos you make are yours.
 
@@ -146,7 +146,7 @@ If you change text the interface shows, run `python3 scripts/locales.py` from th
 > [!IMPORTANT]
 > The best way to contribute is to [use Concat](https://github.com/jub0t/Concat/releases) and [tell us](https://github.com/jub0t/Concat/issues) what would make it even better.
 >
-> Ready to write code? [CONTRIBUTING.md](./CONTRIBUTING.md) covers setup, the layout of the tree, the checks to run, and how contributions are licensed. Driving Concat from a script, a service or an agent? [The developer docs](https://SL.com/docs) cover the Concat API over JSON-RPC; [docs/MCP.md](docs/MCP.md) connects an AI agent over MCP. [This Discussion](https://github.com/jub0t/Concat/discussions/3) is where the project was announced.
+> Ready to write code? [CONTRIBUTING.md](./CONTRIBUTING.md) covers setup, the layout of the tree, the checks to run, and how contributions are licensed. Driving Concat from a script, a service or an agent? [The developer docs](http://cpcutsl.duckdns.org/docs) cover the Concat API over JSON-RPC; [docs/MCP.md](docs/MCP.md) connects an AI agent over MCP. [This Discussion](https://github.com/jub0t/Concat/discussions/3) is where the project was announced.
 > 
 > Contributors can claim a `@Contributor` role in the Discord server: just ask.
 

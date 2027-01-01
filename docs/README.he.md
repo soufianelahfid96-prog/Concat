@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://SL.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://cpcutsl.duckdns.org/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **הורידו את Concat מ-[SL.com](https://SL.com/) או מ-[GitHub Releases](https://github.com/jub0t/Concat/releases), שני הבתים הרשמיים שלו.** שם הוא תמיד חינמי, בלי פרסומות.
+> **הורידו את Concat מ-[cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) או מ-[GitHub Releases](https://github.com/jub0t/Concat/releases), שני הבתים הרשמיים שלו.** שם הוא תמיד חינמי, בלי פרסומות.
 
 ## אודות
 
@@ -91,14 +91,14 @@ Concat הוא עורך וידאו חינמי בקוד פתוח ל-Windows, ל-ma
 
 ## הורדה
 
-**[הורידו את Concat מ-SL.com](https://SL.com/#download)**. העמוד בוחר את הגרסה המתאימה למחשב שלכם, ו[מדריך ההתקנה](https://SL.com/guides/install) מלווה אתכם צעד אחר צעד. כל הגרסאות נמצאות גם ב-[GitHub Releases](https://github.com/jub0t/Concat/releases).
+**[הורידו את Concat מ-cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/#download)**. העמוד בוחר את הגרסה המתאימה למחשב שלכם, ו[מדריך ההתקנה](http://cpcutsl.duckdns.org/guides/install) מלווה אתכם צעד אחר צעד. כל הגרסאות נמצאות גם ב-[GitHub Releases](https://github.com/jub0t/Concat/releases).
 
 - **Windows** · מעבדי Intel ו-AMD של 64 ביט, כתוכנית התקנה או כקובץ `.msi`
 - **macOS** · Apple silicon ו-Intel
 - **Linux** · x86_64 ו-ARM, כ-`.deb`, ‏`.rpm`, ‏`.AppImage`, חבילת Arch, או Flatpak קהילתי ב-[Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · טלפונים וטאבלטים
 
-חדשים ב-Concat? התחילו עם [העריכה הראשונה שלכם](https://SL.com/guides/first-edit), בדקו [מה המחשב צריך](https://SL.com/guides/system-requirements), או [שאלו בפורום](https://SL.com/forum/help).
+חדשים ב-Concat? התחילו עם [העריכה הראשונה שלכם](http://cpcutsl.duckdns.org/guides/first-edit), בדקו [מה המחשב צריך](http://cpcutsl.duckdns.org/guides/system-requirements), או [שאלו בפורום](http://cpcutsl.duckdns.org/forum/help).
 
 ## שאלות
 
@@ -108,7 +108,7 @@ Concat הוא עורך וידאו חינמי בקוד פתוח ל-Windows, ל-ma
 
 **צריך חשבון?** לא. ההתחברות היא לבחירתכם.
 
-**החומר שלי נשאר פרטי?** כן. הוא נשאר במכשיר שלכם. [מדיניות הפרטיות](https://SL.com/privacy) מפרטת למה Concat מתחבר לאינטרנט.
+**החומר שלי נשאר פרטי?** כן. הוא נשאר במכשיר שלכם. [מדיניות הפרטיות](http://cpcutsl.duckdns.org/privacy) מפרטת למה Concat מתחבר לאינטרנט.
 
 **אפשר להשתמש בו ל-YouTube, ל-TikTok ולעבודות ללקוחות?** כן. הסרטונים שאתם יוצרים הם שלכם.
 
@@ -119,7 +119,7 @@ Concat הוא עורך וידאו חינמי בקוד פתוח ל-Windows, ל-ma
 > [!IMPORTANT]
 > הדרך הטובה ביותר לתרום היא [להשתמש ב-Concat](https://github.com/jub0t/Concat/releases) ו[לספר לנו](https://github.com/jub0t/Concat/issues) מה יהפוך אותו לטוב עוד יותר.
 >
-> מוכנים לכתוב קוד? [CONTRIBUTING.md](../CONTRIBUTING.md) מכסה את ההתקנה, מבנה העץ, הבדיקות שצריך להריץ ואת רישוי התרומות. מפעילים את Concat מסקריפט, משירות או מסוכן? [תיעוד המפתחים](https://SL.com/docs) מכסה את ה-API של Concat ואת ערוץ התעבורה שלו: JSON-RPC. [בדיון הזה](https://github.com/jub0t/Concat/discussions/3) הוכרז הפרויקט.
+> מוכנים לכתוב קוד? [CONTRIBUTING.md](../CONTRIBUTING.md) מכסה את ההתקנה, מבנה העץ, הבדיקות שצריך להריץ ואת רישוי התרומות. מפעילים את Concat מסקריפט, משירות או מסוכן? [תיעוד המפתחים](http://cpcutsl.duckdns.org/docs) מכסה את ה-API של Concat ואת ערוץ התעבורה שלו: JSON-RPC. [בדיון הזה](https://github.com/jub0t/Concat/discussions/3) הוכרז הפרויקט.
 > 
 > תורמים יכולים לקבל תפקיד `@Contributor` בשרת ה-Discord: רק צריך לבקש.
 

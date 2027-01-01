@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://SL.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="http://cpcutsl.duckdns.org/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Concat را از [SL.com](https://SL.com/) یا [GitHub Releases](https://github.com/jub0t/Concat/releases) بگیرید، دو خانهٔ رسمی آن.** آنجا همیشه رایگان و بدون تبلیغ است.
+> **Concat را از [cpcutsl.duckdns.org](http://cpcutsl.duckdns.org/) یا [GitHub Releases](https://github.com/jub0t/Concat/releases) بگیرید، دو خانهٔ رسمی آن.** آنجا همیشه رایگان و بدون تبلیغ است.
 
 ## دربارهٔ Concat
 
@@ -91,14 +91,14 @@ Concat یک ویرایشگر ویدیوی رایگان و متن‌باز برا
 
 ## دانلود
 
-**[Concat را از SL.com دانلود کنید](https://SL.com/#download)**. صفحه نسخهٔ مناسب رایانه‌تان را انتخاب می‌کند و [راهنمای نصب](https://SL.com/guides/install) قدم‌به‌قدم همراهتان است. همهٔ نسخه‌ها در [GitHub Releases](https://github.com/jub0t/Concat/releases) هم هستند.
+**[Concat را از cpcutsl.duckdns.org دانلود کنید](http://cpcutsl.duckdns.org/#download)**. صفحه نسخهٔ مناسب رایانه‌تان را انتخاب می‌کند و [راهنمای نصب](http://cpcutsl.duckdns.org/guides/install) قدم‌به‌قدم همراهتان است. همهٔ نسخه‌ها در [GitHub Releases](https://github.com/jub0t/Concat/releases) هم هستند.
 
 - **Windows** · پردازنده‌های ۶۴ بیتی Intel و AMD، به‌صورت نصب‌کننده یا `.msi`
 - **macOS** · Apple silicon و Intel
 - **Linux** · x86_64 و ARM، به‌صورت `.deb`، `.rpm`، `.AppImage`، بستهٔ Arch، یا Flatpak اجتماعی روی [Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · گوشی و تبلت
 
-تازه با Concat آشنا شده‌اید؟ با [اولین تدوینتان](https://SL.com/guides/first-edit) شروع کنید، ببینید [رایانه‌تان چه می‌خواهد](https://SL.com/guides/system-requirements)، یا [در انجمن بپرسید](https://SL.com/forum/help).
+تازه با Concat آشنا شده‌اید؟ با [اولین تدوینتان](http://cpcutsl.duckdns.org/guides/first-edit) شروع کنید، ببینید [رایانه‌تان چه می‌خواهد](http://cpcutsl.duckdns.org/guides/system-requirements)، یا [در انجمن بپرسید](http://cpcutsl.duckdns.org/forum/help).
 
 ## پرسش‌ها
 
@@ -108,7 +108,7 @@ Concat یک ویرایشگر ویدیوی رایگان و متن‌باز برا
 
 **حساب کاربری لازم است؟** نه. ورود اختیاری است.
 
-**فیلم‌هایم خصوصی می‌مانند؟** بله. روی دستگاه خودتان می‌مانند. [سیاست حریم خصوصی](https://SL.com/privacy) می‌گوید Concat برای چه کارهایی آنلاین می‌شود.
+**فیلم‌هایم خصوصی می‌مانند؟** بله. روی دستگاه خودتان می‌مانند. [سیاست حریم خصوصی](http://cpcutsl.duckdns.org/privacy) می‌گوید Concat برای چه کارهایی آنلاین می‌شود.
 
 **می‌توانم برای YouTube، TikTok و کار مشتری از آن استفاده کنم؟** بله. ویدیوهایی که می‌سازید مال خودتان است.
 
@@ -119,7 +119,7 @@ Concat یک ویرایشگر ویدیوی رایگان و متن‌باز برا
 > [!IMPORTANT]
 > بهترین راه مشارکت این است که [از Concat استفاده کنید](https://github.com/jub0t/Concat/releases) و [به ما بگویید](https://github.com/jub0t/Concat/issues) چه چیزی آن را بهتر می‌کند.
 >
-> آمادهٔ کدنویسی هستید؟ [CONTRIBUTING.md](../CONTRIBUTING.md) راه‌اندازی، چیدمان درخت، بررسی‌هایی که باید اجرا شوند و نحوهٔ مجوزدهی مشارکت‌ها را پوشش می‌دهد. Concat را از یک اسکریپت، سرویس یا عامل هدایت می‌کنید؟ [مستندات توسعه‌دهندگان](https://SL.com/docs) API و روش انتقال Concat را پوشش می‌دهد: JSON-RPC. پروژه در [این گفت‌وگو](https://github.com/jub0t/Concat/discussions/3) معرفی شد.
+> آمادهٔ کدنویسی هستید؟ [CONTRIBUTING.md](../CONTRIBUTING.md) راه‌اندازی، چیدمان درخت، بررسی‌هایی که باید اجرا شوند و نحوهٔ مجوزدهی مشارکت‌ها را پوشش می‌دهد. Concat را از یک اسکریپت، سرویس یا عامل هدایت می‌کنید؟ [مستندات توسعه‌دهندگان](http://cpcutsl.duckdns.org/docs) API و روش انتقال Concat را پوشش می‌دهد: JSON-RPC. پروژه در [این گفت‌وگو](https://github.com/jub0t/Concat/discussions/3) معرفی شد.
 > 
 > مشارکت‌کنندگان می‌توانند نقش `@Contributor` را در سرور Discord بگیرند: فقط درخواست کنید.
 
