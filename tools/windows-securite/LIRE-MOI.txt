@@ -1,0 +1,41 @@
+CONCAT - PACK PROPRE ET SUR
+============================
+
+Ce pack ne contient AUCUN .exe et ne telecharge rien.
+Il sert a verifier le fichier deja sur ton PC et a nettoyer les doublons.
+
+POURQUOI WINDOWS AFFICHE "Unknown publisher" ?
+L'installateur Concat 0.2.15 n'est pas signe avec un certificat
+de confiance. SmartScreen previent donc avant l'installation.
+Ce message ne prouve pas un virus, mais il ne prouve pas non plus
+que le fichier est propre. Il faut verifier avant de decider.
+
+ETAPES (dans l'ordre)
+1. Double-clique : 1-VERIFIER-CONCAT.bat
+   - Il liste les fichiers Concat dans Telechargements
+   - Il affiche la signature et le SHA256 de chaque fichier
+   - Il propose un scan Microsoft Defender du fichier choisi
+2. Compare le SHA256 affiche avec celui publie sur la page
+   officielle du projet que tu m'as donnee :
+   https://github.com/jub0t/Concat
+   (onglet Releases, version 0.2.15)
+   - Si le SHA256 est DIFFERENT : ne lance pas le fichier.
+     Supprime-le et re-telecharge uniquement depuis cette page.
+   - Si le SHA256 est IDENTIQUE et Defender ne trouve rien :
+     le fichier correspond a l'officiel, mais SmartScreen peut
+     encore apparaitre car il n'est pas signe. La decision
+     d'installer t'appartient.
+3. Double-clique : 2-NETTOYER-DOUBLONS.bat
+   - Il liste d'abord les doublons Concat (1), (2)... et les
+     archives Concat .zip/.rar/.7z dans Telechargements
+   - Il ne supprime RIEN sans que tu tapes OUI
+   - Les fichiers partent dans la Corbeille (recuperables),
+     jamais en suppression definitive
+
+REGLES DE SECURITE
+- Telecharge Concat uniquement depuis github.com/jub0t/Concat
+- Ne lance aucun "Concat" venu d'un autre site, d'une pub ou
+  d'un message
+- Garde une seule copie de l'installateur, supprime les (1), (2)
+- Aucun pack, moi y compris, ne peut rendre un .exe non signe
+  "sans message SmartScreen" sans certificat de signature
