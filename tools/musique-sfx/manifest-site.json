@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "sounds": [
+    {
+      "id": "whoosh",
+      "name": "Whoosh",
+      "category": "Whoosh",
+      "file": "01-whoosh.wav",
+      "duration": 0.6,
+      "bytes": 52964,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "b352b07d10bc1aeb103d496fb8bbdc820a51b45b8b7a291c350d42b45a9e4ac7"
+    },
+    {
+      "id": "whoosh-rapide",
+      "name": "Whoosh rapide",
+      "category": "Whoosh",
+      "file": "02-whoosh-rapide.wav",
+      "duration": 0.35,
+      "bytes": 30912,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "4d231fe950b59440ce15d56ba1f4e6a9703a678989c8826b3327527ce014380d"
+    },
+    {
+      "id": "impact",
+      "name": "Impact",
+      "category": "Impact",
+      "file": "03-impact.wav",
+      "duration": 0.7,
+      "bytes": 61782,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "d43b5423b3628f6747be461f1e471a659bc93a5830740db62c7f67f73ecd177d"
+    },
+    {
+      "id": "bass-hit",
+      "name": "Bass hit",
+      "category": "Impact",
+      "file": "04-bass-hit.wav",
+      "duration": 0.9,
+      "bytes": 79424,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "6836a339fd60fad8067e919e6e180c5b450d229a768622e029f15f14eb4dd303"
+    },
+    {
+      "id": "riser",
+      "name": "Riser",
+      "category": "Riser",
+      "file": "05-riser.wav",
+      "duration": 1.2,
+      "bytes": 105884,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "5cf19f7aae8870ce7345589f151eea94dc7f3127428fceb105686af32704a537"
+    },
+    {
+      "id": "pop",
+      "name": "Pop",
+      "category": "Impact",
+      "file": "06-pop.wav",
+      "duration": 0.18,
+      "bytes": 15920,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "927403e3666b31c307592669e491617bcd88bd2c72427bf0a9043d6acaed4a49"
+    },
+    {
+      "id": "ding-succes",
+      "name": "Ding succes",
+      "category": "Impact",
+      "file": "07-ding-succes.wav",
+      "duration": 0.8,
+      "bytes": 70604,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "dfb38253308633af42928a1e55a3f36d377989fb6599da2d6d2ecef3c25f8c69"
+    },
+    {
+      "id": "notification",
+      "name": "Notification",
+      "category": "Ambience",
+      "file": "08-notification.wav",
+      "duration": 0.62,
+      "bytes": 54728,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "2ba101a9f6fc8921e7187b823148686c5560ec20c2ccdbaed235316c01ebb350"
+    },
+    {
+      "id": "click",
+      "name": "Click",
+      "category": "Impact",
+      "file": "09-click.wav",
+      "duration": 0.08,
+      "bytes": 7100,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "5e26b5d82369ac33951f668a9d5c6dc4145a95237637bcb427f417d916b46b96"
+    },
+    {
+      "id": "musique-energie-120bpm",
+      "name": "Musique energie 120 BPM",
+      "category": "Music",
+      "file": "10-musique-energie-120bpm.wav",
+      "duration": 17.6,
+      "bytes": 1552364,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "72d44fa92a77905659896c8cd7eb8159d4f2f69e56d5679a4db8ea2b2eae0d33"
+    },
+    {
+      "id": "musique-douce",
+      "name": "Musique douce",
+      "category": "Music",
+      "file": "11-musique-douce.wav",
+      "duration": 17.4,
+      "bytes": 1534724,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "bf16dd0214b43bd0daa225f30b4a31c0fba1b4ff94a93dafca6205bb7b28185f"
+    },
+    {
+      "id": "transition-swoosh",
+      "name": "Transition swoosh",
+      "category": "Whoosh",
+      "file": "12-transition-swoosh.wav",
+      "duration": 0.8,
+      "bytes": 70604,
+      "license": "CC0-1.0",
+      "source": "http://cpcutsl.duckdns.org/",
+      "author": "SL",
+      "sha256": "b41e4ff0a087ff5e0607ab74386c5e53639e18a96312fd1b5af94891ccc08878"
+    }
+  ]
+}
