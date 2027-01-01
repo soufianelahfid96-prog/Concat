@@ -1,0 +1,66 @@
+{
+  "license": "Royalty-free, synthesized, no samples",
+  "import": "Concat > Audio > Import",
+  "sounds": [
+    {
+      "file": "01-whoosh.wav",
+      "size": 52964,
+      "sha256": "b352b07d10bc1aeb103d496fb8bbdc820a51b45b8b7a291c350d42b45a9e4ac7"
+    },
+    {
+      "file": "02-whoosh-rapide.wav",
+      "size": 30912,
+      "sha256": "4d231fe950b59440ce15d56ba1f4e6a9703a678989c8826b3327527ce014380d"
+    },
+    {
+      "file": "03-impact.wav",
+      "size": 61782,
+      "sha256": "d43b5423b3628f6747be461f1e471a659bc93a5830740db62c7f67f73ecd177d"
+    },
+    {
+      "file": "04-bass-hit.wav",
+      "size": 79424,
+      "sha256": "6836a339fd60fad8067e919e6e180c5b450d229a768622e029f15f14eb4dd303"
+    },
+    {
+      "file": "05-riser.wav",
+      "size": 105884,
+      "sha256": "5cf19f7aae8870ce7345589f151eea94dc7f3127428fceb105686af32704a537"
+    },
+    {
+      "file": "06-pop.wav",
+      "size": 15920,
+      "sha256": "927403e3666b31c307592669e491617bcd88bd2c72427bf0a9043d6acaed4a49"
+    },
+    {
+      "file": "07-ding-succes.wav",
+      "size": 70604,
+      "sha256": "dfb38253308633af42928a1e55a3f36d377989fb6599da2d6d2ecef3c25f8c69"
+    },
+    {
+      "file": "08-notification.wav",
+      "size": 54728,
+      "sha256": "2ba101a9f6fc8921e7187b823148686c5560ec20c2ccdbaed235316c01ebb350"
+    },
+    {
+      "file": "09-click.wav",
+      "size": 7100,
+      "sha256": "5e26b5d82369ac33951f668a9d5c6dc4145a95237637bcb427f417d916b46b96"
+    },
+    {
+      "file": "10-musique-energie-120bpm.wav",
+      "size": 1552364,
+      "sha256": "72d44fa92a77905659896c8cd7eb8159d4f2f69e56d5679a4db8ea2b2eae0d33"
+    },
+    {
+      "file": "11-musique-douce.wav",
+      "size": 1534724,
+      "sha256": "bf16dd0214b43bd0daa225f30b4a31c0fba1b4ff94a93dafca6205bb7b28185f"
+    },
+    {
+      "file": "12-transition-swoosh.wav",
+      "size": 70604,
+      "sha256": "b41e4ff0a087ff5e0607ab74386c5e53639e18a96312fd1b5af94891ccc08878"
+    }
+  ]
+}
