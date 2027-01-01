@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.star-history.com/jub0t/concat"><img src="https://api.star-history.com/badge?repo=jub0t/concat&type=rank" alt="Star History Rank" height="62" /></a>
-  <a href="https://concatapp.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
+  <a href="https://SL.com/"><img src="../assets/download_button.svg" alt="Download Concat" width="251" /></a>
   <a href="https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-191379" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/191379" alt="jub0t%2FConcat | Trendshift" width="250" height="55"/></a>
 </p>
 
@@ -42,7 +42,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Haal Concat van [concatapp.com](https://concatapp.com/) of [GitHub Releases](https://github.com/jub0t/Concat/releases), de twee officiële plekken.** Daar is het altijd gratis en zonder advertenties.
+> **Haal Concat van [SL.com](https://SL.com/) of [GitHub Releases](https://github.com/jub0t/Concat/releases), de twee officiële plekken.** Daar is het altijd gratis en zonder advertenties.
 
 ## Over Concat
 
@@ -91,14 +91,14 @@ Alles draait op je eigen computer of telefoon, ook de AI. Installeer het, sleep 
 
 ## Downloaden
 
-**[Download Concat van concatapp.com](https://concatapp.com/#download)**. De pagina kiest de juiste versie voor je computer, en de [installatiegids](https://concatapp.com/guides/install) helpt je stap voor stap. Elke versie staat ook op [GitHub Releases](https://github.com/jub0t/Concat/releases).
+**[Download Concat van SL.com](https://SL.com/#download)**. De pagina kiest de juiste versie voor je computer, en de [installatiegids](https://SL.com/guides/install) helpt je stap voor stap. Elke versie staat ook op [GitHub Releases](https://github.com/jub0t/Concat/releases).
 
 - **Windows** · 64-bits Intel en AMD, als installatieprogramma of `.msi`
 - **macOS** · Apple silicon en Intel
 - **Linux** · x86_64 en ARM, als `.deb`, `.rpm`, `.AppImage`, Arch-pakket of een community-Flatpak op [Flatpark](https://flatpark.org/apps/app.concat.editor/)
 - **Android** · telefoons en tablets
 
-Nieuw bij Concat? Begin met [je eerste montage](https://concatapp.com/guides/first-edit), bekijk [wat je computer nodig heeft](https://concatapp.com/guides/system-requirements) of [vraag het op het forum](https://concatapp.com/forum/help).
+Nieuw bij Concat? Begin met [je eerste montage](https://SL.com/guides/first-edit), bekijk [wat je computer nodig heeft](https://SL.com/guides/system-requirements) of [vraag het op het forum](https://SL.com/forum/help).
 
 ## Vragen
 
@@ -108,7 +108,7 @@ Nieuw bij Concat? Begin met [je eerste montage](https://concatapp.com/guides/fir
 
 **Heb ik een account nodig?** Nee. Inloggen is optioneel.
 
-**Blijven mijn beelden privé?** Ja. Ze blijven op je apparaat. In het [privacybeleid](https://concatapp.com/privacy) staat waarvoor Concat online gaat.
+**Blijven mijn beelden privé?** Ja. Ze blijven op je apparaat. In het [privacybeleid](https://SL.com/privacy) staat waarvoor Concat online gaat.
 
 **Mag ik het gebruiken voor YouTube, TikTok en klantwerk?** Ja. De video's die je maakt zijn van jou.
 
@@ -119,7 +119,7 @@ Nieuw bij Concat? Begin met [je eerste montage](https://concatapp.com/guides/fir
 > [!IMPORTANT]
 > De beste manier om bij te dragen is [Concat gebruiken](https://github.com/jub0t/Concat/releases) en [ons vertellen](https://github.com/jub0t/Concat/issues) wat het nog beter zou maken.
 >
-> Klaar om code te schrijven? [CONTRIBUTING.md](../CONTRIBUTING.md) beschrijft de installatie, de indeling van de broncode, de controles die je moet draaien en onder welke licentie bijdragen vallen. Stuur je Concat aan vanuit een script, een service of een agent? [De ontwikkelaarsdocumentatie](https://concatapp.com/docs) beschrijft de Concat-API en het transport ervan: JSON-RPC. In [deze Discussion](https://github.com/jub0t/Concat/discussions/3) werd het project aangekondigd.
+> Klaar om code te schrijven? [CONTRIBUTING.md](../CONTRIBUTING.md) beschrijft de installatie, de indeling van de broncode, de controles die je moet draaien en onder welke licentie bijdragen vallen. Stuur je Concat aan vanuit een script, een service of een agent? [De ontwikkelaarsdocumentatie](https://SL.com/docs) beschrijft de Concat-API en het transport ervan: JSON-RPC. In [deze Discussion](https://github.com/jub0t/Concat/discussions/3) werd het project aangekondigd.
 > 
 > Bijdragers kunnen een `@Contributor`-rol krijgen op de Discord-server: vraag er gewoon om.
 
