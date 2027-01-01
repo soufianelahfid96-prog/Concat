@@ -1,0 +1,14 @@
+format = 2
+
+[effect]
+id = "concat.bounce-transition"
+name = "Bounce"
+kind = "transition"
+category = "Slide"
+order = 12
+aliases = ["caprocket", "capcut"]
+description = "The next shot drops in from above and lands with a bounce, like a CapCut card."
+
+[transition]
+fallback = "cross-fade"
+entry = "effect.wgsl"
