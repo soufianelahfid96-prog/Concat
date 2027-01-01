@@ -1,0 +1,3 @@
+Musique et SFX libres de droits (synthétisés, aucun sample).
+Dans Concat : page Audio (library) > Import > choisir ces fichiers. Ils restent dans ta bibliothèque pour tous les projets.
+Whoosh/impact/riser pour les transitions, pop/ding pour les prix et CTA, musique 120 BPM pour les reels Darija.
