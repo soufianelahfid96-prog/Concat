@@ -50,8 +50,7 @@ pub fn mirror(file: &str) -> String {
 /// The Audio page's Concat sounds: the list of them, read the first time
 /// the shelf is asked for and never at startup. The schema, and where the
 /// files go, is `docs/AUDIO_LIBRARY.md`.
-pub const SOUNDS_MANIFEST: &str =
-    "http://capcutsl.wuaze.com/audio/manifest.json";
+pub const SOUNDS_MANIFEST: &str = "http://capcutsl.wuaze.com/audio/manifest.json";
 
 /// The repository the sounds live in.
 pub const SOUNDS_REPO: &str = "SL/assets";
@@ -64,9 +63,7 @@ pub const SOUNDS_RELEASE: &str = "audio-v1";
 /// repository. The bytes are checked against the manifest's digest
 /// whichever answers.
 pub fn sound_sources(file: &str) -> Vec<String> {
-    vec![
-        format!("http://capcutsl.wuaze.com/audio/{file}"),
-    ]
+    vec![format!("http://capcutsl.wuaze.com/audio/{file}")]
 }
 
 /// A Hugging Face repository holding the same mirror, when there is one -
