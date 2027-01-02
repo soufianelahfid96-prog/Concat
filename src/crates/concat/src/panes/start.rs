@@ -98,9 +98,9 @@ pub fn shown<'a>(
 
 /// The official site, which the guides and the developer docs are pages of:
 /// the same site as [`HOME`], under its own paths.
-const SITE: &str = "http://capcutsl.wuaze.com";
+const SITE: &str = "https://capcutsl.wuaze.com";
 /// Concat's home on the web: its library and its forum.
-const HOME: &str = "http://capcutsl.wuaze.com/";
+const HOME: &str = "https://capcutsl.wuaze.com/";
 /// The repository: the code, the issues, the releases.
 pub const REPOSITORY: &str = "https://github.com/jub0t/Concat";
 

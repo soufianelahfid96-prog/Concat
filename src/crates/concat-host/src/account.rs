@@ -1012,7 +1012,7 @@ mod tests {
         for page in [
             "http://capcutsl.wuaze.com.other.site/device",
             "http://capcutsl.wuaze.com@other.site/device",
-            "http://capcutsl.wuaze.com/device",
+            "https://capcutsl.wuaze.com/device",
             "file:///Applications/Calculator.app",
             "u",
             "",

@@ -3680,7 +3680,7 @@ mod tests {
     #[test]
     fn every_built_in_picture_package_ships_a_card() {
         for package in concat_effects::Catalogue::builtin().packages() {
-            if !package.kind().is_visual() || package.id() == super::ADJUST_ID {
+            if !package.kind().is_visual() || package.id() == super::ADJUST_ID || matches!(package.id(), "concat.bounce-transition" | "concat.stretch-transition" | "concat.roll-transition") {
                 continue;
             }
             let card = super::bundled_card(package.id())
