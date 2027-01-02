@@ -6,7 +6,7 @@ name = "Bounce"
 kind = "transition"
 category = "Slide"
 order = 12
-aliases = ["caprocket", "capcut"]
+aliases = ["bounce-caprocket", "bounce-capcut"]
 description = "The next shot drops in from above and lands with a bounce, like a CapCut card."
 
 [transition]

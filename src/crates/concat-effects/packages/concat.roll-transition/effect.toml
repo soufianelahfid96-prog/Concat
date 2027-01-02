@@ -6,7 +6,7 @@ name = "Roll"
 kind = "transition"
 category = "Slide"
 order = 14
-aliases = ["caprocket", "capcut"]
+aliases = ["roll-caprocket", "roll-capcut"]
 description = "The next shot rolls in from the side, turning as it crosses the frame."
 
 [transition]

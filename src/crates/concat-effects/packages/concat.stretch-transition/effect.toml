@@ -6,7 +6,7 @@ name = "Stretch"
 kind = "transition"
 category = "Zoom"
 order = 13
-aliases = ["caprocket", "capcut"]
+aliases = ["stretch-caprocket", "stretch-capcut"]
 description = "The last shot squeezes to a line and the next stretches open from it."
 
 [transition]
